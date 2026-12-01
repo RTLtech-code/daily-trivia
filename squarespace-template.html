@@ -296,9 +296,9 @@ function renderScore(){
     var url = location.origin + location.pathname;
     var brag = all ? (right === 3 ? "I got all 3 right. Can you match it?" : "I got " + right + " of 3 right. Can you beat me?")
                    : "I've got " + right + " of " + played + " right so far. Can you beat me?";
-    shareMsg = ["Road Trip Locals Daily Trivia · " + shortDate]
+    shareMsg = ["Road Trip Locals Daily Trivia · " + shortDate, ""]
       .concat(CATS.map(function(c){ return ICONS[c] + " " + LABELS[c] + " " + (r[c] === null ? "⬜" : r[c] ? "✅" : "❌"); }))
-      .concat([brag, "Play today's 3 questions: " + url]).join("\n");
+      .concat(["", brag, "", "Play today's 3 questions: " + url]).join("\n");
     shareSubject = (all ? "I got " + right + " of 3" : "I've got " + right + " of " + played) + " on today's Road Trip Locals trivia. Can you beat me?";
     $("email").href = "mailto:?subject=" + encodeURIComponent(shareSubject) + "&body=" + encodeURIComponent(shareMsg);
   });
@@ -312,7 +312,7 @@ function copyText(text){
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ toast("Score copied. Paste it in a text or email."); }, fallback);
   else fallback();
 }
-$("share").hidden = !phone; $("copy").hidden = phone;
+$("share").hidden = !phone; $("copy").hidden = phone; $("email").hidden = phone; // phones: the share sheet already offers text and email
 $("share").onclick = function(){ if (shareMsg) navigator.share({text:shareMsg}).catch(function(){}); };
 $("copy").onclick = function(){ if (shareMsg) copyText(shareMsg); };
 var toastTimer;
