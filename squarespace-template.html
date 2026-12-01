@@ -18,7 +18,9 @@
 #rtl-trivia h2.rtl-title{font-size:clamp(28px,6vw,38px);font-weight:400;line-height:1.15;margin:4px 0}
 #rtl-trivia .rtl-date{color:var(--muted);font-size:15px}
 /* Category colors (white text on each is 6.3:1 or better; each is 4.5:1+ on the site background) */
-#rtl-trivia{--c-yellowstone:#8a5300;--t-yellowstone:#fbf1df;--c-parks:#2f6136;--t-parks:#e6f0e4;--c-roadtrips:#245b8a;--t-roadtrips:#e3edf6;--cat:var(--c-yellowstone);--cat-tint:var(--t-yellowstone)}
+#rtl-trivia{--c-yellowstone:#8a5300;--t-yellowstone:#fbf1df;--c-parks:#2f6136;--t-parks:#e6f0e4;--c-roadtrips:#245b8a;--t-roadtrips:#e3edf6;--cat:var(--sage-dark);--cat-tint:var(--soft)}
+#rtl-trivia[data-cat="yellowstone"]{--cat:var(--c-yellowstone);--cat-tint:var(--t-yellowstone)}
+#rtl-trivia .rtl-stats[hidden]{display:none}
 #rtl-trivia[data-cat="parks"]{--cat:var(--c-parks);--cat-tint:var(--t-parks)}
 #rtl-trivia[data-cat="roadtrips"]{--cat:var(--c-roadtrips);--cat-tint:var(--t-roadtrips)}
 #rtl-trivia .rtl-pick-label{font-size:17px;font-weight:700;text-align:center;margin:0 0 10px}
@@ -127,7 +129,7 @@
       </div>
     </div>
   </div>
-  <dl class="rtl-stats" aria-label="Your stats for this category">
+  <dl class="rtl-stats" data-el="stats" hidden aria-label="Your stats for this category">
     <div class="rtl-stat"><dt>Played</dt><dd data-el="played">0</dd></div>
     <div class="rtl-stat"><dt>Correct</dt><dd data-el="pct">0%</dd></div>
     <div class="rtl-stat"><dt>Best streak</dt><dd data-el="best">0</dd></div>
@@ -165,7 +167,7 @@ function todayKey(d){ var p = mt(d); return p.y + "-" + ("0" + p.m).slice(-2) + 
 function dayNumber(d){ var p = mt(d); return Math.floor((Date.UTC(p.y, p.m - 1, p.d) - LAUNCH) / 864e5) + 1; }
 
 var day = dayNumber(), key = todayKey(), cache = {};
-var cat = store.get("cat", "yellowstone"); if (!LABELS[cat]) cat = "yellowstone";
+var cat = null; // nothing is open until the visitor picks a category
 
 // Questions play in file order, one per day. New questions are only ever appended, so past days never change.
 function load(c){
@@ -183,15 +185,16 @@ function answerFor(c, q){ var a = store.get("ans:" + c + ":" + key, null); retur
 function answeredAny(c){ return !!store.get("ans:" + c + ":" + key, null); }
 
 function renderTabs(){
-  root.querySelectorAll(".rtl-tab").forEach(function(t){
+  root.querySelectorAll(".rtl-tab").forEach(function(t, i){
     var on = t.getAttribute("data-cat") === cat, done = answeredAny(t.getAttribute("data-cat"));
-    t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+    t.setAttribute("aria-selected", on); t.tabIndex = on || (!cat && i === 0) ? 0 : -1;
     t.querySelector(".rtl-tab-status").innerHTML = done ? '<span aria-hidden="true">✓ </span>Answered' : "Play today";
   });
-  root.setAttribute("data-cat", cat);
-  root.querySelector("#rtl-panel").setAttribute("aria-labelledby", "rtl-tab-" + cat);
+  if (cat) root.setAttribute("data-cat", cat); else root.removeAttribute("data-cat");
+  root.querySelector("#rtl-panel").setAttribute("aria-labelledby", cat ? "rtl-tab-" + cat : "rtl-pick");
 }
 function renderStats(){
+  $("stats").hidden = !cat; if (!cat) return;
   var s = stats(cat);
   $("played").textContent = s.played;
   $("pct").textContent = s.played ? Math.round(s.correct / s.played * 100) + "%" : "0%";
@@ -203,7 +206,9 @@ var current = null;
 function render(focusVerdict){
   renderTabs(); renderStats();
   var c = cat;
-  $("msg").hidden = false; $("msg").textContent = "Loading today's question…"; $("body").hidden = true;
+  $("msg").hidden = false; $("body").hidden = true;
+  if (!c){ $("msg").textContent = "Pick a category above to see today's question. Play all three in any order."; return; }
+  $("msg").textContent = "Loading today's question…";
   load(c).then(function(bank){
     if (c !== cat) return;
     var q = current = questionFor(c, bank), ans = answerFor(c, q);
@@ -252,11 +257,11 @@ function answer(choice, q){
   store.set("stats:" + cat, s);
   render(true);
 }
-function select(c, focus){ cat = c; store.set("cat", c); render(false); if (focus) root.querySelector("#rtl-tab-" + c).focus(); }
+function select(c, focus){ cat = c; render(false); if (focus) root.querySelector("#rtl-tab-" + c).focus(); }
 root.querySelectorAll(".rtl-tab").forEach(function(t){
   t.onclick = function(){ select(t.getAttribute("data-cat")); };
   t.onkeydown = function(e){
-    var i = CATS.indexOf(cat), n = CATS.length, next = null;
+    var i = CATS.indexOf(t.getAttribute("data-cat")), n = CATS.length, next = null;
     if (e.key === "ArrowRight") next = CATS[(i + 1) % n];
     else if (e.key === "ArrowLeft") next = CATS[(i - 1 + n) % n];
     else if (e.key === "Home") next = CATS[0];
