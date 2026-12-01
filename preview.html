@@ -61,7 +61,14 @@
 #rtl-trivia .rtl-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 #rtl-trivia .rtl-btn{min-height:44px;border:0;background:var(--cat);color:#fff;font-weight:700;font-size:16px;padding:10px 20px;border-radius:999px;cursor:pointer}
 #rtl-trivia .rtl-btn:hover{filter:brightness(.85)}
-#rtl-trivia .rtl-next{font-size:14px;color:var(--muted)}
+#rtl-trivia .rtl-btn-alt{background:#fff;color:var(--cat);border:2px solid var(--cat);padding:8px 18px;text-decoration:none;display:inline-flex;align-items:center}
+#rtl-trivia .rtl-btn-alt:hover{filter:none;background:var(--cat-tint)}
+#rtl-trivia .rtl-share{border:1px solid var(--track);border-radius:12px;padding:14px;background:var(--soft)}
+#rtl-trivia .rtl-score{font-size:18px;font-weight:700;margin:0 0 10px}
+#rtl-trivia .rtl-score .rtl-marks{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:2px}
+#rtl-trivia .rtl-btns{display:flex;gap:10px;flex-wrap:wrap}
+#rtl-trivia .rtl-btn[hidden]{display:none}
+#rtl-trivia .rtl-next{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
 #rtl-trivia .rtl-msg{color:var(--muted);font-size:16px}
 #rtl-trivia .rtl-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 0;padding:0}
 #rtl-trivia .rtl-stat{background:var(--card);border:1px solid var(--track);border-radius:12px;padding:10px;text-align:center;margin:0}
@@ -110,10 +117,16 @@
       <div class="rtl-result" data-el="result" hidden>
         <p class="rtl-verdict" data-el="verdict" tabindex="-1"></p>
         <div class="rtl-fact"><p data-el="fact"></p><p class="rtl-source">Source: <a data-el="src" target="_blank" rel="noopener"></a><span class="rtl-sr"> (opens in a new tab)</span></p></div>
-        <div class="rtl-row">
-          <button type="button" class="rtl-btn" data-el="share">Share result</button>
-          <span class="rtl-next" data-el="next"></span>
+        <div class="rtl-share">
+          <p class="rtl-score" data-el="score"></p>
+          <div class="rtl-btns">
+            <button type="button" class="rtl-btn" data-el="nextcat" hidden></button>
+            <button type="button" class="rtl-btn" data-el="share">Share my score</button>
+            <button type="button" class="rtl-btn rtl-btn-alt" data-el="copy">Copy my score</button>
+            <a class="rtl-btn rtl-btn-alt" data-el="email" href="#">Email</a>
+          </div>
         </div>
+        <p class="rtl-next" data-el="next"></p>
       </div>
     </div>
   </div>
@@ -122,7 +135,7 @@
     <div class="rtl-stat"><dt>Correct</dt><dd data-el="pct">0%</dd></div>
     <div class="rtl-stat"><dt>Best streak</dt><dd data-el="best">0</dd></div>
   </dl>
-  <p class="rtl-foot">A new question in every category each day at midnight.</p>
+  <p class="rtl-foot">Everyone gets the same three questions. New ones each day at midnight Mountain Time.</p>
   <div class="rtl-toast" data-el="toast" role="status" aria-live="polite"></div>
 </section>
 
@@ -142,8 +155,17 @@ var store = {
 function rng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 function hash(s){ var h = 2166136261; for (var i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 function shuffle(arr, r){ var a = arr.slice(); for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-function todayKey(d){ d = d || new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
-function dayNumber(d){ d = d || new Date(); return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - LAUNCH) / 864e5) + 1; }
+// One clock for everyone: the day changes at midnight Mountain Time, so all visitors share the same questions.
+var TZ = "America/Denver", fmt = null;
+try { fmt = new Intl.DateTimeFormat("en-US", {timeZone:TZ, hourCycle:"h23", year:"numeric", month:"numeric", day:"numeric", hour:"numeric", minute:"numeric", second:"numeric"}); } catch(e){}
+function mt(d){
+  d = d || new Date();
+  if (fmt && fmt.formatToParts){ var o = {}; fmt.formatToParts(d).forEach(function(p){ o[p.type] = +p.value; }); return {y:o.year, m:o.month, d:o.day, s:(o.hour % 24) * 3600 + o.minute * 60 + o.second}; }
+  var u = new Date(d.getTime() - 7 * 36e5); // fallback: UTC-7
+  return {y:u.getUTCFullYear(), m:u.getUTCMonth() + 1, d:u.getUTCDate(), s:u.getUTCHours() * 3600 + u.getUTCMinutes() * 60 + u.getUTCSeconds()};
+}
+function todayKey(d){ var p = mt(d); return p.y + "-" + ("0" + p.m).slice(-2) + "-" + ("0" + p.d).slice(-2); }
+function dayNumber(d){ var p = mt(d); return Math.floor((Date.UTC(p.y, p.m - 1, p.d) - LAUNCH) / 864e5) + 1; }
 
 var day = dayNumber(), key = todayKey(), cache = {};
 var cat = store.get("cat", "yellowstone"); if (!LABELS[cat]) cat = "yellowstone";
@@ -214,7 +236,7 @@ function render(focusVerdict){
       v.textContent = ok ? "Nice! You got it." : "Not quite. The answer is " + q.a + ".";
       v.className = "rtl-verdict " + (ok ? "good" : "bad");
       $("fact").textContent = q.f; $("src").textContent = q.s; $("src").href = q.u;
-      $("result").hidden = false;
+      $("result").hidden = false; renderScore();
       if (focusVerdict) v.focus();
     } else $("result").hidden = true;
     tick();
@@ -225,7 +247,7 @@ function render(focusVerdict){
 }
 function answer(choice, q){
   if (answerFor(cat, q)) return;
-  store.set("ans:" + cat + ":" + key, {id:q.id, choice:choice});
+  store.set("ans:" + cat + ":" + key, {id:q.id, choice:choice, ok:choice === q.a});
   var s = stats(cat), ok = choice === q.a;
   s.played++; if (ok) s.correct++;
   s.streak = ok ? (s.lastDay === day - 1 && s.last ? s.streak + 1 : 1) : 0;
@@ -245,21 +267,62 @@ root.querySelectorAll(".rtl-tab").forEach(function(t){
     if (next){ e.preventDefault(); select(next, true); }
   };
 });
-$("share").onclick = function(){
-  var q = current; if (!q) return;
-  var ok = answerFor(cat, q) === q.a, s = stats(cat);
-  var text = "Road Trip Locals Daily Trivia 🚙\n" + LABELS[cat] + " #" + day + ": " + (ok ? "✅" : "❌") + (s.streak > 1 ? "  🔥" + s.streak : "") + "\n" + location.origin + location.pathname;
-  if (navigator.share) { navigator.share({text:text}).catch(function(){}); return; }
-  if (navigator.clipboard) navigator.clipboard.writeText(text).then(function(){ toast("Result copied to clipboard."); }, function(){ toast("Couldn't copy. Please try again."); });
-};
+// Today's combined score across all three categories, and the message people share.
+var ICONS = {yellowstone:"🦬", parks:"🌲", roadtrips:"🚗"}, shareMsg = "", shareSubject = "";
+var phone = !!navigator.share && window.matchMedia && matchMedia("(pointer:coarse)").matches;
+function results(){
+  return Promise.all(CATS.map(function(c){
+    var a = store.get("ans:" + c + ":" + key, null);
+    if (!a) return null;
+    if (typeof a.ok === "boolean") return a.ok;
+    return load(c).then(function(bank){ var q = questionFor(c, bank); return a.id === q.id ? a.choice === q.a : null; }, function(){ return null; });
+  })).then(function(list){ var r = {}; CATS.forEach(function(c, i){ r[c] = list[i]; }); return r; });
+}
+function renderScore(){
+  results().then(function(r){
+    var played = 0, right = 0, next = null, after = CATS.slice(CATS.indexOf(cat) + 1).concat(CATS);
+    CATS.forEach(function(c){ if (r[c] !== null){ played++; if (r[c]) right++; } });
+    after.forEach(function(c){ if (!next && r[c] === null) next = c; });
+    var all = played === CATS.length;
+    $("score").innerHTML = (all ? "Today's score: " : "So far today: ") + right + " of " + played + " right" +
+      '<span class="rtl-marks">' + CATS.map(function(c){
+        return LABELS[c] + (r[c] === null ? ": not played yet" : r[c] ? ' <span aria-hidden="true">✓</span><span class="rtl-sr">right</span>' : ' <span aria-hidden="true">✗</span><span class="rtl-sr">wrong</span>');
+      }).join(" · ") + "</span>";
+    var nb = $("nextcat"); nb.hidden = !next;
+    if (next){ nb.textContent = "Play " + LABELS[next] + " next"; nb.onclick = function(){ select(next, true); }; }
+    $("share").classList.toggle("rtl-btn-alt", !all); $("copy").classList.toggle("rtl-btn-alt", !all);
+    var url = location.origin + location.pathname;
+    var brag = all ? (right === 3 ? "I got all 3 right. Can you match it?" : "I got " + right + " of 3 right. Can you beat me?")
+                   : "I've got " + right + " of " + played + " right so far. Can you beat me?";
+    shareMsg = ["Road Trip Locals Daily Trivia · " + shortDate]
+      .concat(CATS.map(function(c){ return ICONS[c] + " " + LABELS[c] + " " + (r[c] === null ? "⬜" : r[c] ? "✅" : "❌"); }))
+      .concat([brag, "Play today's 3 questions: " + url]).join("\n");
+    shareSubject = (all ? "I got " + right + " of 3" : "I've got " + right + " of " + played) + " on today's Road Trip Locals trivia. Can you beat me?";
+    $("email").href = "mailto:?subject=" + encodeURIComponent(shareSubject) + "&body=" + encodeURIComponent(shareMsg);
+  });
+}
+function copyText(text){
+  function fallback(){
+    var t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand("copy"); } catch(e){} document.body.removeChild(t);
+    toast(ok ? "Score copied. Paste it in a text or email." : "Couldn't copy. Please try again.");
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ toast("Score copied. Paste it in a text or email."); }, fallback);
+  else fallback();
+}
+$("share").hidden = !phone; $("copy").hidden = phone;
+$("share").onclick = function(){ if (shareMsg) navigator.share({text:shareMsg}).catch(function(){}); };
+$("copy").onclick = function(){ if (shareMsg) copyText(shareMsg); };
 var toastTimer;
 function toast(msg){ var t = $("toast"); t.textContent = msg; clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.textContent = ""; }, 3000); }
 function tick(){
-  var now = new Date(), mid = new Date(now); mid.setHours(24, 0, 0, 0);
+  var now = new Date();
   if (todayKey(now) !== key) { location.reload(); return; }
-  var ms = mid - now; $("next").textContent = "Next question in " + Math.floor(ms / 36e5) + "h " + Math.floor(ms % 36e5 / 6e4) + "m";
+  var left = 86400 - mt(now).s; $("next").textContent = "New questions in " + Math.floor(left / 3600) + "h " + Math.floor(left % 3600 / 60) + "m";
 }
-$("date").textContent = new Date().toLocaleDateString(undefined, {weekday:"long", month:"long", day:"numeric", year:"numeric"});
+var dateLabel = new Date(Date.UTC(+key.slice(0, 4), +key.slice(5, 7) - 1, +key.slice(8, 10), 12));
+$("date").textContent = dateLabel.toLocaleDateString(undefined, {timeZone:"UTC", weekday:"long", month:"long", day:"numeric", year:"numeric"});
+var shortDate = dateLabel.toLocaleDateString("en-US", {timeZone:"UTC", month:"short", day:"numeric"});
 render(false); setInterval(tick, 30000);
 })();
 </script>

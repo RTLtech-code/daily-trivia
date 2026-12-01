@@ -5,7 +5,7 @@ One question a day in three categories (Yellowstone, National Parks, Road Trips)
 ## Files
 - `questions/*.json` holds the question banks and is the **master copy**. Each question links to the official source used to verify it.
 - `squarespace-template.html` is the widget (HTML, CSS and JS) with a `__SRC__` placeholder for the questions URL.
-- `squarespace-code-block.html` is the **built** file to paste into one Squarespace Code Block (about 15 KB).
+- `squarespace-code-block.html` is the **built** file to paste into one Squarespace Code Block (about 25 KB).
 - `preview.html` is a local test page that loads `questions/` from this folder.
 - `tools/build.js` rebuilds both HTML files. `tools/config.json` sets where the live site loads questions from.
 - `tools/check.js` validates the banks: required fields, three wrong answers, https sources, no duplicates.

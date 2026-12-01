@@ -3,7 +3,8 @@
 // Usage: node tools/rebalance-future.js
 const fs = require("fs"), path = require("path"), { balance, report } = require("./schedule");
 const LAUNCH = Date.UTC(2026, 10, 17), now = new Date();
-const today = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - LAUNCH) / 864e5) + 1;
+const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Denver", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(now).map(x => [x.type, +x.value]));
+const today = Math.floor((Date.UTC(p.year, p.month - 1, p.day) - LAUNCH) / 864e5) + 1; // the day number in Mountain Time, same as the widget
 const keep = today + 1; // days 1..tomorrow stay fixed
 for (const f of ["yellowstone", "parks", "roadtrips"]) {
   const file = path.join(__dirname, "..", "questions", f + ".json"), bank = JSON.parse(fs.readFileSync(file, "utf8"));
