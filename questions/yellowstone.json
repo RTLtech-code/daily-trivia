@@ -226,242 +226,18 @@
    "d": "medium"
   },
   {
-   "id": "ys-053",
-   "q": "Which non-native fish threatens native cutthroat trout in Yellowstone Lake?",
-   "a": "Lake trout",
+   "id": "ys-086",
+   "q": "Yellowstone's Petrified Tree, near Tower Junction, is an ancient what?",
+   "a": "Redwood",
    "w": [
-    "Carp",
-    "Northern pike",
-    "Brown trout"
+    "Oak",
+    "Pine",
+    "Palm"
    ],
-   "f": "Gillnetting is the park's main tool for reducing the lake trout population. Crews set the nets in deep water to avoid catching cutthroat.",
-   "s": "National Park Service: Fish Management",
-   "u": "https://www.nps.gov/yell/learn/management/fish.htm",
+   "f": "Redwoods once grew here in a much warmer climate before volcanic mudflows buried them.",
+   "s": "National Park Service: Tower–Roosevelt",
+   "u": "https://www.nps.gov/yell/planyourvisit/towerrplan.htm",
    "d": "medium"
-  },
-  {
-   "id": "ys-113",
-   "d": "easy",
-   "q": "Which Yellowstone grizzlies usually leave their winter dens first?",
-   "a": "Adult males",
-   "w": [
-    "Mothers with cubs",
-    "Yearlings",
-    "They all wake up the same day"
-   ],
-   "f": "Males often come out in early March, and mothers with cubs follow in April and May.",
-   "s": "National Park Service: First Grizzly Sighting of 2026",
-   "u": "https://www.nps.gov/yell/learn/news/26003.htm"
-  },
-  {
-   "id": "ys-105",
-   "d": "hard",
-   "q": "What has Yellowstone used on Sylvan Pass in winter to set off avalanches safely?",
-   "a": "An artillery howitzer and explosives",
-   "w": [
-    "Giant fans",
-    "Snowplows with sirens",
-    "Hot-water hoses"
-   ],
-   "f": "Controlled avalanches help keep the East Entrance road safe for winter travelers.",
-   "s": "National Park Service: Yellowstone Superintendent's Compendium",
-   "u": "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf"
-  },
-  {
-   "id": "ys-028",
-   "q": "Roughly how often does Old Faithful erupt these days?",
-   "a": "About every 100 minutes",
-   "w": [
-    "Every 15 minutes",
-    "Every 6 hours",
-    "Once a day"
-   ],
-   "f": "As of January 2025, the median wait between eruptions was 102 minutes (give or take 10). Intervals ranged from 54 to 118 minutes.",
-   "s": "National Park Service: Old Faithful",
-   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-121",
-   "d": "easy",
-   "q": "How did Old Faithful get its name?",
-   "a": "It erupts on a regular schedule",
-   "w": [
-    "It never stops steaming",
-    "It's the oldest geyser on Earth",
-    "A ranger named Faith found it"
-   ],
-   "f": "An 1870 expedition named it after watching how dependably it erupted.",
-   "s": "National Park Service: Old Faithful Geyser",
-   "u": "https://www.nps.gov/places/old-faithful-geyser.htm"
-  },
-  {
-   "id": "ys-063",
-   "q": "Which Yellowstone lake is thought to be the largest lake in the lower 48 states that you can't reach by road?",
-   "a": "Shoshone Lake",
-   "w": [
-    "Lewis Lake",
-    "Heart Lake",
-    "Yellowstone Lake"
-   ],
-   "f": "Paddlers reach it from Lewis Lake. Motorboats aren't allowed on it.",
-   "s": "National Park Service: Shoshone Lake",
-   "u": "https://www.nps.gov/yell/learn/nature/shoshone-lake.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-100",
-   "d": "medium",
-   "q": "About how much snow falls in Yellowstone in an average year?",
-   "a": "About 150 inches",
-   "w": [
-    "About 15 inches",
-    "About 50 inches",
-    "About 1,000 inches"
-   ],
-   "f": "Higher elevations can get double that.",
-   "s": "National Park Service: Yellowstone Weather",
-   "u": "https://www.nps.gov/yell/planyourvisit/weather.htm"
-  },
-  {
-   "id": "ys-138",
-   "d": "easy",
-   "q": "What does Yellowstone recommend each hiker carry in bear country?",
-   "a": "Bear spray",
-   "w": [
-    "A whistle only",
-    "A bell",
-    "Bug spray"
-   ],
-   "f": "Carry it where you can reach it fast, like a chest or hip holster, not inside your pack.",
-   "s": "National Park Service: Yellowstone Safety",
-   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
-  },
-  {
-   "id": "ys-062",
-   "q": "How fast can Yellowstone's pronghorn sprint?",
-   "a": "45 to 50 mph",
-   "w": [
-    "15 to 20 mph",
-    "25 to 30 mph",
-    "80 to 90 mph"
-   ],
-   "f": "That speed may be left over from a time when pronghorn had to outrun an American cheetah, which is now extinct.",
-   "s": "National Park Service: Pronghorn",
-   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-160",
-   "d": "hard",
-   "q": "About how big is Yellowstone Lake?",
-   "a": "About 132 square miles",
-   "w": [
-    "About 13 square miles",
-    "About 500 square miles",
-    "About 1,300 square miles"
-   ],
-   "f": "It has the largest population of wild cutthroat trout in North America.",
-   "s": "National Park Service: Yellowstone Lake",
-   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm"
-  },
-  {
-   "id": "ys-056",
-   "q": "Which is Yellowstone's hottest thermal area?",
-   "a": "Norris Geyser Basin",
-   "w": [
-    "Upper Geyser Basin",
-    "West Thumb Geyser Basin",
-    "Mammoth Hot Springs"
-   ],
-   "f": "A scientific drill hole at Norris recorded 459°F just 1,087 feet below the surface, the highest temperature measured in any Yellowstone thermal area.",
-   "s": "National Park Service: Norris Geyser Basin",
-   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-155",
-   "d": "easy",
-   "q": "What gives Yellowstone's mudpots their rotten-egg smell?",
-   "a": "Hydrogen sulfide gas",
-   "w": [
-    "Rotting plants",
-    "Bison dung",
-    "Carbon dioxide"
-   ],
-   "f": "Mudpots are acidic hot springs that dissolve the rock around them into bubbling mud.",
-   "s": "National Park Service: Hydrothermal Features",
-   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
-  },
-  {
-   "id": "ys-068",
-   "q": "The West Thumb of Yellowstone Lake is a caldera inside what?",
-   "a": "Another caldera",
-   "w": [
-    "A glacier valley",
-    "A meteor crater",
-    "An old riverbed"
-   ],
-   "f": "An eruption about 174,000 years ago created West Thumb, which is about the same size as Oregon's Crater Lake.",
-   "s": "National Park Service: West Thumb and the South",
-   "u": "https://www.nps.gov/yell/planyourvisit/westthumbgrantvillage.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-112",
-   "d": "hard",
-   "q": "Before Steamboat Geyser woke up in March 2018, how long had it been quiet?",
-   "a": "More than 3½ years",
-   "w": [
-    "About 3 days",
-    "About 3 weeks",
-    "More than 300 years"
-   ],
-   "f": "Its new active phase set records for eruptions per year.",
-   "s": "U.S. Geological Survey: Steamboat Geyser's 2018 Reawakening",
-   "u": "https://www.usgs.gov/publications/2018-reawakening-and-eruption-dynamics-steamboat-geyser-worlds-tallest-active-geyser"
-  },
-  {
-   "id": "ys-179",
-   "d": "easy",
-   "q": "Which type of hydrothermal feature is the most common in Yellowstone?",
-   "a": "Hot springs",
-   "w": [
-    "Geysers",
-    "Mudpots",
-    "Fumaroles"
-   ],
-   "f": "Some hot springs can even explode and act like geysers.",
-   "s": "National Park Service: Hot Springs",
-   "u": "https://www.nps.gov/yell/learn/nature/hotsprings.htm"
-  },
-  {
-   "id": "ys-173",
-   "d": "medium",
-   "q": "Besides grizzly bears, which Yellowstone animal is listed as threatened?",
-   "a": "Canada lynx",
-   "w": [
-    "Bison",
-    "Gray wolf",
-    "Bald eagle"
-   ],
-   "f": "Yellowstone is home to 67 species of mammals.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
-  },
-  {
-   "id": "ys-060",
-   "q": "About how often does Yellowstone's Lone Star Geyser erupt?",
-   "a": "About every 3 hours",
-   "w": [
-    "About every 10 minutes",
-    "About once a week",
-    "About once a year"
-   ],
-   "f": "It shoots 30 to 45 feet high from a 12-foot cone, at the end of a flat trail you can walk or bike.",
-   "s": "National Park Service: Lone Star Geyser Trail",
-   "u": "https://www.nps.gov/thingstodo/yell-trail-lone-star-geyser.htm",
-   "d": "hard"
   },
   {
    "id": "ys-016",
@@ -478,466 +254,74 @@
    "d": "easy"
   },
   {
-   "id": "ys-110",
-   "d": "medium",
-   "q": "Mystic Falls, near Biscuit Basin, drops about how far?",
-   "a": "70 feet",
+   "id": "ys-020",
+   "q": "A microbe discovered in a Yellowstone hot spring made which scientific tool possible?",
+   "a": "PCR DNA testing",
    "w": [
-    "7 feet",
-    "300 feet",
-    "700 feet"
+    "The polio vaccine",
+    "Penicillin",
+    "Solar panels"
    ],
-   "f": "It's on the Little Firehole River, a short hike from the Old Faithful area.",
-   "s": "National Park Service: Mystic Falls Trail",
-   "u": "https://www.nps.gov/thingstodo/yell-trail-mystic-falls.htm"
-  },
-  {
-   "id": "ys-167",
-   "d": "medium",
-   "q": "Grand Prismatic Spring is in which geyser basin?",
-   "a": "Midway Geyser Basin",
-   "w": [
-    "Upper Geyser Basin",
-    "Norris Geyser Basin",
-    "West Thumb Geyser Basin"
-   ],
-   "f": "The NPS calls it perhaps the most photographed hot spring in the park.",
-   "s": "National Park Service: Madison",
-   "u": "https://www.nps.gov/yell/planyourvisit/madisonplan.htm"
-  },
-  {
-   "id": "ys-029",
-   "q": "About how many visits did Yellowstone get in 2024?",
-   "a": "About 4.7 million",
-   "w": [
-    "About 470,000",
-    "About 1.2 million",
-    "About 15 million"
-   ],
-   "f": "The 2024 total was 44% higher than in 2022, when historic floods cut off access to parts of the park.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "f": "Thomas Brock and Hudson Freeze described Thermus aquaticus in 1969. Its heat-resistant enzyme, Taq polymerase, makes PCR work.",
+   "s": "National Park Service: Discovering Life in Yellowstone",
+   "u": "https://www.nps.gov/articles/thermophile-yell.htm",
    "d": "hard"
   },
   {
-   "id": "ys-186",
-   "d": "easy",
-   "q": "When Yellowstone's Ear Spring erupted in 2018, what came shooting out?",
-   "a": "Coins and trash dating back to the 1930s",
-   "w": [
-    "Gold nuggets",
-    "Dinosaur bones",
-    "Fish"
-   ],
-   "f": "Never throw anything into a hot spring.",
-   "s": "National Park Service: Hydrothermal Systems",
-   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-systems.htm"
-  },
-  {
-   "id": "ys-023",
-   "q": "Which is the world's tallest active geyser?",
-   "a": "Steamboat Geyser",
+   "id": "ys-098",
+   "d": "medium",
+   "q": "Which Yellowstone geyser is the tallest predictable geyser in the world?",
+   "a": "Grand Geyser",
    "w": [
     "Old Faithful",
-    "Grand Geyser",
+    "Steamboat Geyser",
     "Castle Geyser"
    ],
-   "f": "Steamboat's major eruptions shoot water more than 300 feet high. It's in the Norris Geyser Basin.",
-   "s": "National Park Service: Steamboat Geyser",
-   "u": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm",
-   "d": "medium"
+   "f": "Grand erupts in powerful bursts up to about 200 feet. Steamboat goes higher, but nobody can predict when.",
+   "s": "National Park Service: Grand Geyser",
+   "u": "https://www.nps.gov/places/000/grand-geyser.htm"
   },
   {
-   "id": "ys-171",
+   "id": "ys-125",
    "d": "easy",
-   "q": "Which of the Yellowstone River's two big waterfalls is taller?",
-   "a": "Lower Falls",
+   "q": "In fall, what loud call do bull elk make during mating season?",
+   "a": "A bugle",
    "w": [
-    "Upper Falls",
-    "They're the same height",
-    "Tower Fall"
+    "A howl",
+    "A roar",
+    "A honk"
    ],
-   "f": "Lower Falls drops 308 feet.",
-   "s": "National Park Service: Canyon Village",
-   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
-  },
-  {
-   "id": "ys-092",
-   "d": "hard",
-   "q": "About how often does Grand Geyser erupt?",
-   "a": "Every 7 to 15 hours",
-   "w": [
-    "Every 15 minutes",
-    "Every 3 days",
-    "Once a month"
-   ],
-   "f": "Each eruption lasts 9 to 12 minutes, so rangers post predictions to help visitors catch it.",
-   "s": "National Park Service: Grand Geyser Stop",
-   "u": "https://www.nps.gov/features/yell/tours/oldfaithful/grandg.htm"
-  },
-  {
-   "id": "ys-051",
-   "q": "How many entrances does Yellowstone have?",
-   "a": "Five",
-   "w": [
-    "Three",
-    "Four",
-    "Seven"
-   ],
-   "f": "The park has 392 miles of paved roads and more than 15 miles of boardwalk.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-018",
-   "q": "Which animal is the most numerous large mammal in Yellowstone?",
-   "a": "Elk",
-   "w": [
-    "Bison",
-    "Mule deer",
-    "Pronghorn"
-   ],
-   "f": "In summer, 10,000 to 20,000 elk live in the park. Fewer than 2,000 stay through the winter.",
-   "s": "National Park Service: Elk",
-   "u": "https://www.nps.gov/yell/learn/nature/elk.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-025",
-   "q": "The NPS says the travertine terraces at Mammoth Hot Springs look like what?",
-   "a": "A cave turned inside out",
-   "w": [
-    "A frozen waterfall",
-    "A wedding cake",
-    "A coral reef"
-   ],
-   "f": "Hot water rising through limestone builds the terraces, and they can change shape surprisingly fast.",
-   "s": "National Park Service: Hydrothermal Features",
-   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-008",
-   "q": "Yellowstone Lake is North America's largest freshwater lake above what elevation?",
-   "a": "7,000 feet",
-   "w": [
-    "5,000 feet",
-    "9,000 feet",
-    "10,000 feet"
-   ],
-   "f": "The lake sits at 7,733 feet. It has 141 miles of shoreline and is up to 430 feet deep.",
-   "s": "National Park Service: Yellowstone Lake",
-   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-127",
-   "d": "medium",
-   "q": "When Yellowstone became a park in 1872, Wyoming and Montana were what?",
-   "a": "Territories, not yet states",
-   "w": [
-    "Part of Canada",
-    "Already states",
-    "Part of Mexico"
-   ],
-   "f": "Both became states in 1889 and 1890, after the park was created.",
-   "s": "National Park Service: Birth of a National Park",
-   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm"
-  },
-  {
-   "id": "ys-153",
-   "d": "easy",
-   "q": "Which feature helps you tell a grizzly bear from a black bear?",
-   "a": "A shoulder hump",
-   "w": [
-    "Tall, pointed ears",
-    "A long tail",
-    "Spots on its back"
-   ],
-   "f": "Grizzlies have a distinct shoulder hump, a dish-shaped face and long claws.",
-   "s": "National Park Service: Brown Bears",
-   "u": "https://www.nps.gov/subjects/bears/brown-bears.htm"
-  },
-  {
-   "id": "ys-066",
-   "q": "About how long is the Grand Canyon of the Yellowstone?",
-   "a": "About 20 miles",
-   "w": [
-    "About 2 miles",
-    "About 75 miles",
-    "About 277 miles"
-   ],
-   "f": "It runs from the Upper Falls to the Tower Fall area and is 800 to 1,200 feet deep.",
-   "s": "National Park Service: Grand Canyon of the Yellowstone",
-   "u": "https://www.nps.gov/yell/learn/nature/grand-canyon.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-163",
-   "d": "medium",
-   "q": "Steamboat Geyser, the world's tallest active geyser, is in which geyser basin?",
-   "a": "Norris Geyser Basin",
-   "w": [
-    "Upper Geyser Basin",
-    "Midway Geyser Basin",
-    "Lower Geyser Basin"
-   ],
-   "f": "Its major eruptions shoot water more than 300 feet high.",
-   "s": "National Park Service: Steamboat Geyser",
-   "u": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm"
-  },
-  {
-   "id": "ys-181",
-   "d": "easy",
-   "q": "About how much can a bull bison weigh?",
-   "a": "Up to 2,000 pounds",
-   "w": [
-    "Up to 200 pounds",
-    "Up to 500 pounds",
-    "Up to 10,000 pounds"
-   ],
-   "f": "Cows weigh about 1,000 pounds.",
-   "s": "National Park Service: Bison",
-   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
-  },
-  {
-   "id": "ys-135",
-   "d": "medium",
-   "q": "A healthy bull elk's antlers weigh about how much per pair?",
-   "a": "About 30 pounds",
-   "w": [
-    "About 3 pounds",
-    "About 100 pounds",
-    "About 300 pounds"
-   ],
-   "f": "They can be almost 6 feet wide.",
+   "f": "The rut runs from early September to mid-October. Bulls are aggressive then, so keep your distance.",
    "s": "National Park Service: Elk",
    "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
   },
   {
-   "id": "ys-164",
-   "d": "hard",
-   "q": "About how many miles of paved roads are in Yellowstone?",
-   "a": "392 miles",
-   "w": [
-    "42 miles",
-    "1,100 miles",
-    "2,500 miles"
-   ],
-   "f": "The park covers about 3,472 square miles.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
-  },
-  {
-   "id": "ys-013",
-   "q": "Which Yellowstone geyser shoots at an angle across the Firehole River?",
-   "a": "Riverside Geyser",
-   "w": [
-    "Castle Geyser",
-    "Daisy Geyser",
-    "Grotto Geyser"
-   ],
-   "f": "Riverside is in the Upper Geyser Basin, not far from Old Faithful.",
-   "s": "National Park Service: Hydrothermal Features",
-   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-174",
-   "d": "easy",
-   "q": "Coyotes are known by what nickname?",
-   "a": "Song dogs",
-   "w": [
-    "Ghost wolves",
-    "Prairie foxes",
-    "Moon cats"
-   ],
-   "f": "A coyote is about one-third the size of a wolf.",
-   "s": "National Park Service: Coyote",
-   "u": "https://www.nps.gov/yell/learn/nature/coyote.htm"
-  },
-  {
-   "id": "ys-165",
+   "id": "ys-158",
    "d": "medium",
-   "q": "How tall is the Upper Falls of the Yellowstone River?",
-   "a": "109 feet",
+   "q": "Yellowstone Lake has North America's largest population of which wild fish?",
+   "a": "Cutthroat trout",
    "w": [
-    "30 feet",
-    "250 feet",
-    "500 feet"
+    "Rainbow trout",
+    "Brook trout",
+    "Arctic grayling"
    ],
-   "f": "It's upstream of the much taller Lower Falls.",
-   "s": "National Park Service: Canyon Village",
-   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+   "f": "The lake covers about 132 square miles.",
+   "s": "National Park Service: Yellowstone Lake",
+   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm"
   },
   {
-   "id": "ys-026",
-   "q": "How many Native American tribes have historic ties to Yellowstone?",
-   "a": "27",
+   "id": "ys-038",
+   "q": "People have been quarrying Yellowstone's Obsidian Cliff for toolmaking for more than how long?",
+   "a": "11,000 years",
    "w": [
-    "3",
-    "9",
-    "62"
+    "500 years",
+    "2,000 years",
+    "100,000 years"
    ],
-   "f": "Yellowstone also has more than 1,800 known archeological sites.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "f": "Obsidian Cliff became a National Historic Landmark in 1996.",
+   "s": "National Park Service: Obsidian Cliff",
+   "u": "https://www.nps.gov/yell/learn/historyculture/obsidiancliff.htm",
    "d": "hard"
-  },
-  {
-   "id": "ys-070",
-   "q": "What is the largest wild waterfowl in North America, found in Yellowstone?",
-   "a": "Trumpeter swan",
-   "w": [
-    "Canada goose",
-    "Common loon",
-    "American white pelican"
-   ],
-   "f": "Their wingspan can reach 8 feet. Around 1930, a small group in the Greater Yellowstone area helped the species survive.",
-   "s": "National Park Service: Trumpeter Swan",
-   "u": "https://www.nps.gov/yell/learn/nature/trumpeter-swan.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-103",
-   "d": "medium",
-   "q": "Which Upper Geyser Basin geyser has a cone thousands of years old and may be the oldest there?",
-   "a": "Castle Geyser",
-   "w": [
-    "Old Faithful",
-    "Daisy Geyser",
-    "Riverside Geyser"
-   ],
-   "f": "Its cone and the platform beneath it form one of the largest geyser deposits in the world.",
-   "s": "National Park Service: Castle Geyser",
-   "u": "https://www.nps.gov/places/000/castle-geyser.htm"
-  },
-  {
-   "id": "ys-030",
-   "q": "In 1901, about how many bison were counted in Yellowstone?",
-   "a": "About 25",
-   "w": [
-    "About 250",
-    "About 2,500",
-    "About 25,000"
-   ],
-   "f": "Congress then paid to buy 21 bison from private owners, and they were raised in the Lamar Valley to rebuild the herd.",
-   "s": "National Park Service: Lamar Buffalo Ranch",
-   "u": "https://www.nps.gov/places/lamar-buffalo-ranch.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-146",
-   "d": "easy",
-   "q": "Which river carved the Grand Canyon of the Yellowstone?",
-   "a": "The Yellowstone River",
-   "w": [
-    "The Firehole River",
-    "The Madison River",
-    "The Snake River"
-   ],
-   "f": "The canyon formed by erosion as the river flowed over softer and softer rock.",
-   "s": "National Park Service: Canyon Village",
-   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
-  },
-  {
-   "id": "ys-072",
-   "q": "Which Yellowstone peak has a fire lookout staffed all summer that hikers can visit?",
-   "a": "Mount Washburn",
-   "w": [
-    "Eagle Peak",
-    "Electric Peak",
-    "Mount Sheridan"
-   ],
-   "f": "A lookout lives at the 10,219-foot summit from mid-June until fire season ends, watching for smoke.",
-   "s": "National Park Service: Mount Washburn",
-   "u": "https://www.nps.gov/places/000/mount-washburn.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-187",
-   "d": "medium",
-   "q": "How far can Yellowstone's bison migrate between their summer and winter ranges?",
-   "a": "Up to 70 miles",
-   "w": [
-    "Up to 2 miles",
-    "Up to 700 miles",
-    "Up to 2,000 miles"
-   ],
-   "f": "Yellowstone's bison are the nation's largest population on public land.",
-   "s": "National Park Service: Bison",
-   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
-  },
-  {
-   "id": "ys-188",
-   "d": "easy",
-   "q": "Yellowstone has the nation's largest bison population on what kind of land?",
-   "a": "Public land",
-   "w": [
-    "Tribal land",
-    "Private ranch land",
-    "Military land"
-   ],
-   "f": "Bison are the largest land mammal in North America.",
-   "s": "National Park Service: Bison",
-   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
-  },
-  {
-   "id": "ys-096",
-   "d": "hard",
-   "q": "Which Yellowstone animal declined sharply after the 1988 fires burned its winter forests?",
-   "a": "Moose",
-   "w": [
-    "Elk",
-    "Bison",
-    "Pronghorn"
-   ],
-   "f": "Unlike moose in many places, Yellowstone's moose rely on old fir forests to survive winter.",
-   "s": "National Park Service: Moose",
-   "u": "https://www.nps.gov/yell/learn/nature/moose.htm"
-  },
-  {
-   "id": "ys-074",
-   "q": "Yellowstone's Gibbon Falls tumbles over the remains of what?",
-   "a": "The rim of the Yellowstone Caldera",
-   "w": [
-    "An old Army dam",
-    "A glacier's edge",
-    "A lava tube"
-   ],
-   "f": "The falls drop 84 feet. The rock wall across the road is part of the caldera's inner rim.",
-   "s": "National Park Service: Gibbon Falls",
-   "u": "https://www.nps.gov/places/000/gibbon-falls.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-019",
-   "q": "Yellowstone's colorful bubbling mudpots are sometimes called what?",
-   "a": "Paint pots",
-   "w": [
-    "Mud mirrors",
-    "Clay kettles",
-    "Soap pits"
-   ],
-   "f": "Minerals in the mud give mudpots so many colors that they earned the nickname 'paint pots.'",
-   "s": "National Park Service: Hydrothermal Features",
-   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-185",
-   "d": "hard",
-   "q": "What is the maximum depth of Yellowstone Lake?",
-   "a": "430 feet",
-   "w": [
-    "43 feet",
-    "1,430 feet",
-    "4,300 feet"
-   ],
-   "f": "The lake's average depth is 138 feet.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
   {
    "id": "ys-034",
@@ -954,380 +338,30 @@
    "d": "medium"
   },
   {
-   "id": "ys-129",
+   "id": "ys-143",
    "d": "easy",
-   "q": "What is the soft, fuzzy skin that covers a bull elk's new antlers while they grow?",
-   "a": "Velvet",
+   "q": "Which Yellowstone animal is the largest member of the deer family?",
+   "a": "Moose",
    "w": [
-    "Felt",
-    "Fleece",
-    "Moss"
+    "Elk",
+    "Mule deer",
+    "White-tailed deer"
    ],
-   "f": "The velvet is full of blood vessels that build the antler. Bulls rub it off by late summer.",
-   "s": "National Park Service: Elk",
-   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
+   "f": "Yellowstone's moose are the smallest subspecies, but a bull can still weigh about 1,000 pounds.",
+   "s": "National Park Service: Moose",
+   "u": "https://www.nps.gov/yell/learn/nature/moose.htm"
   },
   {
-   "id": "ys-006",
-   "q": "Which Yellowstone hydrothermal features can reach temperatures as high as 280°F?",
-   "a": "Fumaroles (steam vents)",
-   "w": [
-    "Mudpots",
-    "Travertine terraces",
-    "Hot spring runoff channels"
-   ],
-   "f": "The NPS says steam vents are often superheated, reaching temperatures as high as 280°F.",
-   "s": "National Park Service: Hydrothermal Features",
-   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-037",
-   "q": "In 1959, a magnitude 7.3 earthquake struck just west of Yellowstone near which lake?",
-   "a": "Hebgen Lake",
-   "w": [
-    "Yellowstone Lake",
-    "Jackson Lake",
-    "Flathead Lake"
-   ],
-   "f": "By the next day, at least 289 springs in the Firehole River basins had erupted as geysers, and 160 of them had no record of ever erupting before.",
-   "s": "U.S. Geological Survey",
-   "u": "https://www.usgs.gov/news/60-years-1959-m73-hebgen-lake-earthquake-its-history-and-effects-yellowstone-region",
-   "d": "hard"
-  },
-  {
-   "id": "ys-002",
-   "q": "What is the highest point in Yellowstone National Park?",
-   "a": "Eagle Peak",
-   "w": [
-    "Mount Washburn",
-    "Electric Peak",
-    "Grand Teton"
-   ],
-   "f": "Eagle Peak reaches 11,358 feet. The park's lowest point is Reese Creek, at 5,282 feet.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-111",
-   "d": "easy",
-   "q": "Most of Yellowstone National Park is in which state?",
-   "a": "Wyoming",
-   "w": [
-    "Montana",
-    "Idaho",
-    "Colorado"
-   ],
-   "f": "About 96% of the park is in Wyoming. The rest is in Montana (3%) and Idaho (1%).",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
-  },
-  {
-   "id": "ys-078",
-   "q": "Why can't you soak in Yellowstone's Boiling River right now?",
-   "a": "It has been closed since the 2022 floods",
-   "w": [
-    "It got too hot",
-    "Bison took it over",
-    "It dried up in an earthquake"
-   ],
-   "f": "The 2022 flood was called a 500-year event and changed the Gardner River where the Boiling River meets it.",
-   "s": "National Park Service: Swimming in Yellowstone",
-   "u": "https://www.nps.gov/yell/planyourvisit/swimming.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-095",
+   "id": "ys-185",
    "d": "hard",
-   "q": "Which bird plants whitebark pine forests by burying the seeds, a food grizzlies also love?",
-   "a": "Clark's nutcracker",
+   "q": "What is the maximum depth of Yellowstone Lake?",
+   "a": "430 feet",
    "w": [
-    "Steller's jay",
-    "Gray jay",
-    "Pine grosbeak"
+    "43 feet",
+    "1,430 feet",
+    "4,300 feet"
    ],
-   "f": "The bird carries seeds in a pouch under its tongue and buries them, sometimes miles away.",
-   "s": "National Park Service: Whitebark Pine",
-   "u": "https://www.nps.gov/articles/whitebark-pine-brief.htm"
-  },
-  {
-   "id": "ys-150",
-   "d": "easy",
-   "q": "Yellowstone's pikas don't hibernate. How do they get through the winter?",
-   "a": "They eat 'haystacks' of plants they gathered in summer",
-   "w": [
-    "They migrate south to Utah",
-    "They sleep in hot spring caves",
-    "They eat insects under the snow"
-   ],
-   "f": "Pikas live in rocky talus slopes and spend the summer gathering plants into piles.",
-   "s": "National Park Service: Pika",
-   "u": "https://www.nps.gov/yell/learn/nature/pika.htm"
-  },
-  {
-   "id": "ys-012",
-   "q": "The NPS calls Yellowstone's Lamar Buffalo Ranch the birthplace of what?",
-   "a": "Wildlife conservation",
-   "w": [
-    "The national park idea",
-    "The park ranger",
-    "Fly fishing"
-   ],
-   "f": "It was the first effort to save a wild species through intensive management.",
-   "s": "National Park Service: Lamar Buffalo Ranch",
-   "u": "https://www.nps.gov/places/lamar-buffalo-ranch.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-147",
-   "d": "hard",
-   "q": "From 2014 to 2017, about how many cougars lived on Yellowstone's northern range?",
-   "a": "29 to 45",
-   "w": [
-    "3 to 5",
-    "100 to 150",
-    "More than 500"
-   ],
-   "f": "Cougars are secretive, so few visitors ever see one.",
-   "s": "National Park Service: Cougar",
-   "u": "https://www.nps.gov/yell/learn/nature/cougar.htm"
-  },
-  {
-   "id": "ys-132",
-   "d": "easy",
-   "q": "What do bull elk do with their antlers every spring?",
-   "a": "Drop them and grow a new set",
-   "w": [
-    "Keep them for life",
-    "Paint them with mud",
-    "Trade them with other elk"
-   ],
-   "f": "Most bulls shed their antlers in March and April, and new ones start growing right away.",
-   "s": "National Park Service: Elk",
-   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
-  },
-  {
-   "id": "ys-175",
-   "d": "medium",
-   "q": "A trumpeter swan's wingspan can reach about how wide?",
-   "a": "8 feet",
-   "w": [
-    "2 feet",
-    "4 feet",
-    "14 feet"
-   ],
-   "f": "It's North America's largest wild waterfowl.",
-   "s": "National Park Service: Trumpeter Swan",
-   "u": "https://www.nps.gov/yell/learn/nature/trumpeter-swan.htm"
-  },
-  {
-   "id": "ys-114",
-   "d": "medium",
-   "q": "Yellowstone's West Thumb is about the same size as which famous lake?",
-   "a": "Crater Lake",
-   "w": [
-    "Lake Tahoe",
-    "Lake Superior",
-    "The Great Salt Lake"
-   ],
-   "f": "Both fill calderas left by volcanic eruptions.",
-   "s": "National Park Service: West Thumb and the South",
-   "u": "https://www.nps.gov/yell/planyourvisit/westthumbgrantvillage.htm"
-  },
-  {
-   "id": "ys-145",
-   "d": "easy",
-   "q": "When a bison rolls around in the dirt, what is it called?",
-   "a": "Wallowing",
-   "w": [
-    "Grazing",
-    "Rutting",
-    "Bugling"
-   ],
-   "f": "Wallowing keeps biting flies away and rubs off shedding fur. Bulls also wallow during mating season to show off.",
-   "s": "National Park Service: Bison",
-   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
-  },
-  {
-   "id": "ys-047",
-   "q": "Who was Yellowstone's first superintendent?",
-   "a": "Nathaniel P. Langford",
-   "w": [
-    "John Muir",
-    "Ferdinand Hayden",
-    "Stephen Mather"
-   ],
-   "f": "Langford took the job even though it came with no pay.",
-   "s": "National Park Service: Birth of a National Park",
-   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-057",
-   "q": "Why is fishing banned at Fishing Bridge?",
-   "a": "To protect spawning cutthroat trout",
-   "w": [
-    "The bridge was unsafe",
-    "Grizzlies kept stealing the catch",
-    "The water got too hot"
-   ],
-   "f": "Overfishing had helped cause the trout's decline, so the bridge closed to fishing in 1973. Now it's a good place to watch trout instead.",
-   "s": "National Park Service: Fishing Bridge",
-   "u": "https://www.nps.gov/places/000/fishing-bridge.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-083",
-   "q": "The green and orange mats around Yellowstone's hot springs are mostly made of what?",
-   "a": "Heat-loving bacteria",
-   "w": [
-    "Moss",
-    "Rust from old pipes",
-    "Algae from the lake"
-   ],
-   "f": "Some of these cyanobacteria grow in water as hot as about 167°F. Their colors change as the water cools.",
-   "s": "National Park Service: Thermophilic Bacteria",
-   "u": "https://www.nps.gov/yell/learn/nature/thermophilic-bacteria.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-061",
-   "q": "About how old are the fossil forests on Yellowstone's Specimen Ridge?",
-   "a": "About 50 million years",
-   "w": [
-    "About 5,000 years",
-    "About 500,000 years",
-    "About 500 million years"
-   ],
-   "f": "Scientists have counted at least 27 layers of fossil trees stacked in the ridge, many still standing upright.",
-   "s": "National Park Service: Fossil Plants of Yellowstone",
-   "u": "https://www.nps.gov/articles/000/the-incredible-fossil-plants-of-yellowstone-national-park.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-180",
-   "d": "medium",
-   "q": "Norris Geyser Basin is named for Philetus W. Norris. Who was he?",
-   "a": "Yellowstone's second superintendent",
-   "w": [
-    "A gold miner",
-    "The first park ranger",
-    "A railroad president"
-   ],
-   "f": "Norris is Yellowstone's hottest, oldest and most dynamic thermal area.",
-   "s": "National Park Service: Norris Geyser Basin",
-   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm"
-  },
-  {
-   "id": "ys-154",
-   "d": "easy",
-   "q": "Which animal has injured more people in Yellowstone than any other?",
-   "a": "Bison",
-   "w": [
-    "Grizzly bear",
-    "Gray wolf",
-    "Moose"
-   ],
-   "f": "Stay at least 25 yards away from bison and elk.",
-   "s": "National Park Service: Safety",
-   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
-  },
-  {
-   "id": "ys-081",
-   "q": "In 1872, Congress paid $10,000 for Thomas Moran's huge painting of what?",
-   "a": "The Grand Canyon of the Yellowstone",
-   "w": [
-    "Old Faithful",
-    "Yellowstone Lake",
-    "The Tetons"
-   ],
-   "f": "The 7-by-12-foot canvas was bought just months after Yellowstone became a park and hung in the U.S. Capitol.",
-   "s": "National Park Service: Artist Point",
-   "u": "https://www.nps.gov/places/000/grand-canyon-of-the-yellowstone-artist-point.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-005",
-   "q": "About how much of Yellowstone burned in the fires of 1988?",
-   "a": "About 36%",
-   "w": [
-    "About 5%",
-    "About 60%",
-    "About 90%"
-   ],
-   "f": "In total, 793,880 acres of the park burned that summer.",
-   "s": "National Park Service: 1988 Fires",
-   "u": "https://www.nps.gov/yell/learn/nature/1988-fires.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-124",
-   "d": "medium",
-   "q": "Rangers predict Old Faithful's next eruption mostly by measuring what?",
-   "a": "How long the last eruption lasted",
-   "w": [
-    "The air temperature",
-    "The phase of the moon",
-    "How many people are watching"
-   ],
-   "f": "Longer eruptions are followed by longer waits until the next one.",
-   "s": "National Park Service: Old Faithful Virtual Visitor Center",
-   "u": "https://www.nps.gov/features/yell/ofvec/exhibits/eruption/prediction/predict8.htm"
-  },
-  {
-   "id": "ys-085",
-   "q": "How did Yellowstone's Electric Peak get its name?",
-   "a": "Climbers got caught in a lightning storm near its top",
-   "w": [
-    "It has a power line on top",
-    "It glows at night",
-    "A mining company named it"
-   ],
-   "f": "Henry Gannett of the 1872 Hayden Survey was so shaken by the storm that he named the 10,969-foot peak for it.",
-   "s": "National Park Service: Electric Peak",
-   "u": "https://www.nps.gov/yell/blogs/electric-peak.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-120",
-   "d": "medium",
-   "q": "Most of the water at Yellowstone's Norris Geyser Basin is what?",
-   "a": "Acidic",
-   "w": [
-    "Salty",
-    "Frozen",
-    "Drinkable"
-   ],
-   "f": "Norris is home to rare acid geysers and is the park's hottest thermal area.",
-   "s": "National Park Service: Norris Geyser Basin",
-   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm"
-  },
-  {
-   "id": "ys-093",
-   "d": "hard",
-   "q": "Harry Yount, hired in Yellowstone in 1880, is often called the first what?",
-   "a": "National park ranger",
-   "w": [
-    "Park superintendent",
-    "Geyser gazer",
-    "Wildlife photographer"
-   ],
-   "f": "He was hired as a gamekeeper and spent the winter alone in a cabin, then recommended a paid force of rangers.",
-   "s": "National Park Service: Harry Yount",
-   "u": "https://www.nps.gov/parkhistory/hisnps/npshistory/yount.htm"
-  },
-  {
-   "id": "ys-115",
-   "d": "easy",
-   "q": "How many kinds of bears live in Yellowstone?",
-   "a": "Two: grizzly and black bears",
-   "w": [
-    "One: grizzly bears",
-    "Three: grizzly, black and polar bears",
-    "None"
-   ],
-   "f": "Yellowstone has 67 kinds of mammals, including both bear species.",
+   "f": "The lake's average depth is 138 feet.",
    "s": "National Park Service: Park Facts",
    "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
@@ -1346,172 +380,32 @@
    "d": "medium"
   },
   {
-   "id": "ys-048",
-   "q": "French traders gave the Yellowstone River what name?",
-   "a": "Roche Jaune",
-   "w": [
-    "Pierre Dorée",
-    "Mont Jaune",
-    "Rivière d'Or"
-   ],
-   "f": "The Hidatsa named the river for the yellow sandstone bluffs along it in eastern Montana. French traders translated that name as 'Roche Jaune,' which means 'yellow rock.'",
-   "s": "National Park Service: Missouri/Yellowstone Confluence",
-   "u": "https://www.nps.gov/places/missouri-yellowstone-confluence.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-022",
-   "q": "The Yellowstone River is the longest what in the lower 48 states?",
-   "a": "Undammed river",
-   "w": [
-    "River flowing north",
-    "Glacier-fed river",
-    "River with no bridges"
-   ],
-   "f": "The river flows about 671 miles from the Absaroka Mountains to the Missouri River near the North Dakota line.",
-   "s": "National Park Service: Yellowstone River",
-   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-river.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-151",
+   "id": "ys-159",
    "d": "easy",
-   "q": "Which town sits right at Yellowstone's West Entrance?",
-   "a": "West Yellowstone, Montana",
+   "q": "What is the centerpiece of the Old Faithful Inn's lobby?",
+   "a": "A massive stone fireplace",
    "w": [
-    "Gardiner, Montana",
-    "Cody, Wyoming",
-    "Jackson, Wyoming"
+    "A giant totem pole",
+    "An indoor geyser",
+    "A bison statue"
    ],
-   "f": "The West Entrance road leads into the park toward Madison Junction.",
-   "s": "National Park Service: Madison",
-   "u": "https://www.nps.gov/yell/planyourvisit/madisonplan.htm"
+   "f": "The fireplace is made of rhyolite, a volcanic rock.",
+   "s": "National Park Service: Explore Old Faithful",
+   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
   },
   {
-   "id": "ys-040",
-   "q": "What gives the Grand Canyon of the Yellowstone its yellow walls?",
-   "a": "Iron in rock altered by hot water",
+   "id": "ys-013",
+   "q": "Which Yellowstone geyser shoots at an angle across the Firehole River?",
+   "a": "Riverside Geyser",
    "w": [
-    "Gold deposits",
-    "Pollen",
-    "Lichen"
+    "Castle Geyser",
+    "Daisy Geyser",
+    "Grotto Geyser"
    ],
-   "f": "Hot water altered the rhyolite rock, and the iron in it oxidized. The NPS says most of the yellows come from iron and sulfur in the rock.",
-   "s": "National Park Service: Canyon Village and the Grand Canyon",
-   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm",
+   "f": "Riverside is in the Upper Geyser Basin, not far from Old Faithful.",
+   "s": "National Park Service: Hydrothermal Features",
+   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
    "d": "medium"
-  },
-  {
-   "id": "ys-020",
-   "q": "A microbe discovered in a Yellowstone hot spring made which scientific tool possible?",
-   "a": "PCR DNA testing",
-   "w": [
-    "The polio vaccine",
-    "Penicillin",
-    "Solar panels"
-   ],
-   "f": "Thomas Brock and Hudson Freeze described Thermus aquaticus in 1969. Its heat-resistant enzyme, Taq polymerase, makes PCR work.",
-   "s": "National Park Service: Discovering Life in Yellowstone",
-   "u": "https://www.nps.gov/articles/thermophile-yell.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-142",
-   "d": "easy",
-   "q": "Is it legal to swim in water that comes entirely from Yellowstone's hot springs?",
-   "a": "No, it's illegal",
-   "w": [
-    "Yes, anywhere",
-    "Yes, with a permit",
-    "Only in winter"
-   ],
-   "f": "Hot springs can scald, and people have died after entering them.",
-   "s": "National Park Service: Yellowstone Safety",
-   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
-  },
-  {
-   "id": "ys-184",
-   "d": "medium",
-   "q": "A mature bull elk's antlers can grow about how fast?",
-   "a": "Two-thirds of an inch a day",
-   "w": [
-    "An inch a month",
-    "A foot a day",
-    "Half an inch a year"
-   ],
-   "f": "A bull elk weighs about 700 pounds and stands about 5 feet tall at the shoulder.",
-   "s": "National Park Service: Elk",
-   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
-  },
-  {
-   "id": "ys-054",
-   "q": "What is the largest hot spring in Yellowstone?",
-   "a": "Grand Prismatic Spring",
-   "w": [
-    "Morning Glory Pool",
-    "Mammoth Hot Springs",
-    "Abyss Pool"
-   ],
-   "f": "Grand Prismatic is 200 to 330 feet across and more than 121 feet deep. Its rainbow rings come from heat-loving microbes called thermophiles.",
-   "s": "National Park Service: Grand Prismatic Spring",
-   "u": "https://www.nps.gov/places/000/grand-prismatic-spring.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-038",
-   "q": "People have been quarrying Yellowstone's Obsidian Cliff for toolmaking for more than how long?",
-   "a": "11,000 years",
-   "w": [
-    "500 years",
-    "2,000 years",
-    "100,000 years"
-   ],
-   "f": "Obsidian Cliff became a National Historic Landmark in 1996.",
-   "s": "National Park Service: Obsidian Cliff",
-   "u": "https://www.nps.gov/yell/learn/historyculture/obsidiancliff.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-024",
-   "q": "Yellowstone is larger than which two states combined?",
-   "a": "Rhode Island and Delaware",
-   "w": [
-    "Connecticut and Delaware",
-    "New Jersey and Rhode Island",
-    "Vermont and New Hampshire"
-   ],
-   "f": "The park covers 3,472 square miles, or about 2.2 million acres.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-143",
-   "d": "easy",
-   "q": "Which Yellowstone animal is the largest member of the deer family?",
-   "a": "Moose",
-   "w": [
-    "Elk",
-    "Mule deer",
-    "White-tailed deer"
-   ],
-   "f": "Yellowstone's moose are the smallest subspecies, but a bull can still weigh about 1,000 pounds.",
-   "s": "National Park Service: Moose",
-   "u": "https://www.nps.gov/yell/learn/nature/moose.htm"
-  },
-  {
-   "id": "ys-152",
-   "d": "medium",
-   "q": "How close can you legally get to bison and elk in Yellowstone?",
-   "a": "No closer than 25 yards",
-   "w": [
-    "No closer than 5 yards",
-    "No closer than 10 feet",
-    "No closer than 1 mile"
-   ],
-   "f": "For bears, wolves and cougars the rule is 100 yards.",
-   "s": "National Park Service: Safety",
-   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
   },
   {
    "id": "ys-079",
@@ -1528,18 +422,60 @@
    "d": "hard"
   },
   {
-   "id": "ys-033",
-   "q": "Which president signed the law creating Yellowstone National Park?",
-   "a": "Ulysses S. Grant",
+   "id": "ys-181",
+   "d": "easy",
+   "q": "About how much can a bull bison weigh?",
+   "a": "Up to 2,000 pounds",
    "w": [
-    "Theodore Roosevelt",
-    "Abraham Lincoln",
-    "Rutherford B. Hayes"
+    "Up to 200 pounds",
+    "Up to 500 pounds",
+    "Up to 10,000 pounds"
    ],
-   "f": "Grant signed the act on March 1, 1872, only six months after the Hayden Expedition explored the area.",
-   "s": "National Park Service: Birth of a National Park",
-   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
+   "f": "Cows weigh about 1,000 pounds.",
+   "s": "National Park Service: Bison",
+   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
+  },
+  {
+   "id": "ys-169",
+   "d": "medium",
+   "q": "About how many waterfalls does Yellowstone have?",
+   "a": "About 290",
+   "w": [
+    "About 12",
+    "About 60",
+    "About 2,000"
+   ],
+   "f": "It also has more than 500 active geysers, more than half the world's total.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-023",
+   "q": "Which is the world's tallest active geyser?",
+   "a": "Steamboat Geyser",
+   "w": [
+    "Old Faithful",
+    "Grand Geyser",
+    "Castle Geyser"
+   ],
+   "f": "Steamboat's major eruptions shoot water more than 300 feet high. It's in the Norris Geyser Basin.",
+   "s": "National Park Service: Steamboat Geyser",
+   "u": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm",
    "d": "medium"
+  },
+  {
+   "id": "ys-093",
+   "d": "hard",
+   "q": "Harry Yount, hired in Yellowstone in 1880, is often called the first what?",
+   "a": "National park ranger",
+   "w": [
+    "Park superintendent",
+    "Geyser gazer",
+    "Wildlife photographer"
+   ],
+   "f": "He was hired as a gamekeeper and spent the winter alone in a cabin, then recommended a paid force of rangers.",
+   "s": "National Park Service: Harry Yount",
+   "u": "https://www.nps.gov/parkhistory/hisnps/npshistory/yount.htm"
   },
   {
    "id": "ys-041",
@@ -1556,88 +492,312 @@
    "d": "easy"
   },
   {
-   "id": "ys-141",
-   "d": "hard",
-   "q": "What is Yellowstone's record high temperature?",
-   "a": "99°F",
-   "w": [
-    "85°F",
-    "110°F",
-    "120°F"
-   ],
-   "f": "It was recorded at Mammoth Hot Springs in 2002.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
-  },
-  {
-   "id": "ys-144",
+   "id": "ys-161",
    "d": "medium",
-   "q": "About how high does Old Faithful usually shoot?",
-   "a": "About 130 feet on average",
+   "q": "About how tall is the ceiling of the Old Faithful Inn's lobby?",
+   "a": "65 feet",
    "w": [
-    "About 30 feet",
-    "About 300 feet",
-    "About 500 feet"
+    "15 feet",
+    "30 feet",
+    "150 feet"
    ],
-   "f": "Eruptions range from about 106 to 184 feet, last 1.5 to 5 minutes and throw out 3,700 to 8,400 gallons of water.",
+   "f": "The lobby's centerpiece is a massive rhyolite fireplace.",
    "s": "National Park Service: Explore Old Faithful",
    "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
   },
   {
-   "id": "ys-109",
-   "d": "easy",
-   "q": "Yellowstone's geysers and hot springs are powered by heat from what?",
-   "a": "An active volcano",
+   "id": "ys-076",
+   "q": "After waking up in 2018, Steamboat Geyser hit a record of how many eruptions in a single year?",
+   "a": "48",
    "w": [
-    "The sun",
-    "Underground coal fires",
-    "A meteor crater"
+    "3",
+    "12",
+    "300"
    ],
-   "f": "Yellowstone sits on one of the world's largest volcanic calderas.",
+   "f": "It erupted 48 times in both 2019 and 2020, after barely erupting for years.",
+   "s": "National Park Service: Steamboat Geyser",
+   "u": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-011",
+   "q": "Which animal became the official U.S. national mammal in 2016?",
+   "a": "American bison",
+   "w": [
+    "Grizzly bear",
+    "Bald eagle",
+    "Gray wolf"
+   ],
+   "f": "President Obama signed the National Bison Legacy Act on May 9, 2016.",
+   "s": "National Park Service: America's New National Mammal",
+   "u": "https://www.nps.gov/articles/bison-bellows-5-12-16.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-057",
+   "q": "Why is fishing banned at Fishing Bridge?",
+   "a": "To protect spawning cutthroat trout",
+   "w": [
+    "The bridge was unsafe",
+    "Grizzlies kept stealing the catch",
+    "The water got too hot"
+   ],
+   "f": "Overfishing had helped cause the trout's decline, so the bridge closed to fishing in 1973. Now it's a good place to watch trout instead.",
+   "s": "National Park Service: Fishing Bridge",
+   "u": "https://www.nps.gov/places/000/fishing-bridge.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-090",
+   "q": "Mammoth's 37-foot Liberty Cap, a dormant hot spring cone, was named after what?",
+   "a": "Caps worn during the French Revolution",
+   "w": [
+    "The Statue of Liberty's crown",
+    "A ship's smokestack",
+    "A soldier's helmet"
+   ],
+   "f": "The Hayden Survey named it in 1871. Hot water pushed up through the same opening for a very long time, slowly building the cone.",
+   "s": "National Park Service: Liberty Cap",
+   "u": "https://www.nps.gov/places/000/liberty-cap.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-200",
+   "d": "easy",
+   "q": "How many marinas does Yellowstone have?",
+   "a": "One",
+   "w": [
+    "None",
+    "Five",
+    "Twelve"
+   ],
+   "f": "The park also has 52 picnic areas.",
    "s": "National Park Service: Park Facts",
    "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
   {
-   "id": "ys-149",
-   "d": "medium",
-   "q": "If a bison raises its tail, what is it telling you?",
-   "a": "You're too close",
+   "id": "ys-096",
+   "d": "hard",
+   "q": "Which Yellowstone animal declined sharply after the 1988 fires burned its winter forests?",
+   "a": "Moose",
    "w": [
-    "It wants food",
-    "It's about to lie down",
-    "It's calling its calf"
+    "Elk",
+    "Bison",
+    "Pronghorn"
    ],
-   "f": "A raised tail is a warning sign. Back away to at least 25 yards.",
-   "s": "National Park Service: Safety",
-   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+   "f": "Unlike moose in many places, Yellowstone's moose rely on old fir forests to survive winter.",
+   "s": "National Park Service: Moose",
+   "u": "https://www.nps.gov/yell/learn/nature/moose.htm"
   },
   {
-   "id": "ys-052",
-   "q": "Obsidian from Yellowstone's Obsidian Cliff has been found as far away as which region?",
-   "a": "The Ohio River Valley",
+   "id": "ys-022",
+   "q": "The Yellowstone River is the longest what in the lower 48 states?",
+   "a": "Undammed river",
    "w": [
-    "Florida",
-    "New England",
-    "The Yucatán"
+    "River flowing north",
+    "Glacier-fed river",
+    "River with no bridges"
    ],
-   "f": "It's the source of about 90% of the obsidian found at Hopewell mound sites in the Ohio River Valley.",
-   "s": "National Park Service: Obsidian Cliff",
-   "u": "https://www.nps.gov/yell/learn/historyculture/obsidiancliff.htm",
+   "f": "The river flows about 671 miles from the Absaroka Mountains to the Missouri River near the North Dakota line.",
+   "s": "National Park Service: Yellowstone River",
+   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-river.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-157",
+   "d": "easy",
+   "q": "Old Faithful is in which of Yellowstone's geyser basins?",
+   "a": "Upper Geyser Basin",
+   "w": [
+    "Norris Geyser Basin",
+    "West Thumb Geyser Basin",
+    "Lower Geyser Basin"
+   ],
+   "f": "Rangers predict five major geysers in the Upper Geyser Basin, including Old Faithful.",
+   "s": "National Park Service: Explore Old Faithful",
+   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+  },
+  {
+   "id": "ys-031",
+   "q": "Which is the oldest hotel still operating in Yellowstone?",
+   "a": "Lake Yellowstone Hotel",
+   "w": [
+    "Old Faithful Inn",
+    "Roosevelt Lodge",
+    "Canyon Lodge"
+   ],
+   "f": "It opened in 1891. Robert Reamer later added its signature columns and false balconies.",
+   "s": "National Park Service: Lake Hotel and Cabins",
+   "u": "https://www.nps.gov/places/000/lake-hotel-and-cabins.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-116",
+   "d": "hard",
+   "q": "About how many bison lived in Yellowstone before calving season in 2025?",
+   "a": "About 5,300",
+   "w": [
+    "About 500",
+    "About 25,000",
+    "About 100,000"
+   ],
+   "f": "In 1901, only about 25 were counted, so the herd's comeback is a conservation success story.",
+   "s": "National Park Service: Bison",
+   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
+  },
+  {
+   "id": "ys-006",
+   "q": "Which Yellowstone hydrothermal features can reach temperatures as high as 280°F?",
+   "a": "Fumaroles (steam vents)",
+   "w": [
+    "Mudpots",
+    "Travertine terraces",
+    "Hot spring runoff channels"
+   ],
+   "f": "The NPS says steam vents are often superheated, reaching temperatures as high as 280°F.",
+   "s": "National Park Service: Hydrothermal Features",
+   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-043",
+   "q": "Why has Morning Glory Pool lost much of its deep blue color?",
+   "a": "Visitors threw coins and trash in",
+   "w": [
+    "An earthquake drained it",
+    "Algae from tourists' boots",
+    "Acid rain"
+   ],
+   "f": "The junk clogged the vent and the water cooled, so orange and yellow bacteria spread toward the center of the pool.",
+   "s": "National Park Service: Morning Glory Pool",
+   "u": "https://www.nps.gov/places/000/morning-glory-pool.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-105",
+   "d": "hard",
+   "q": "What has Yellowstone used on Sylvan Pass in winter to set off avalanches safely?",
+   "a": "An artillery howitzer and explosives",
+   "w": [
+    "Giant fans",
+    "Snowplows with sirens",
+    "Hot-water hoses"
+   ],
+   "f": "Controlled avalanches help keep the East Entrance road safe for winter travelers.",
+   "s": "National Park Service: Yellowstone Superintendent's Compendium",
+   "u": "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf"
+  },
+  {
+   "id": "ys-053",
+   "q": "Which non-native fish threatens native cutthroat trout in Yellowstone Lake?",
+   "a": "Lake trout",
+   "w": [
+    "Carp",
+    "Northern pike",
+    "Brown trout"
+   ],
+   "f": "Gillnetting is the park's main tool for reducing the lake trout population. Crews set the nets in deep water to avoid catching cutthroat.",
+   "s": "National Park Service: Fish Management",
+   "u": "https://www.nps.gov/yell/learn/management/fish.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-132",
+   "d": "easy",
+   "q": "What do bull elk do with their antlers every spring?",
+   "a": "Drop them and grow a new set",
+   "w": [
+    "Keep them for life",
+    "Paint them with mud",
+    "Trade them with other elk"
+   ],
+   "f": "Most bulls shed their antlers in March and April, and new ones start growing right away.",
+   "s": "National Park Service: Elk",
+   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
+  },
+  {
+   "id": "ys-014",
+   "q": "How tall is the Lower Falls of the Yellowstone River?",
+   "a": "308 feet",
+   "w": [
+    "109 feet",
+    "190 feet",
+    "525 feet"
+   ],
+   "f": "Yellowstone has about 290 waterfalls, and the Lower Falls is the tallest one near a road.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-029",
+   "q": "About how many visits did Yellowstone get in 2024?",
+   "a": "About 4.7 million",
+   "w": [
+    "About 470,000",
+    "About 1.2 million",
+    "About 15 million"
+   ],
+   "f": "The 2024 total was 44% higher than in 2022, when historic floods cut off access to parts of the park.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
    "d": "hard"
   },
   {
-   "id": "ys-098",
+   "id": "ys-172",
    "d": "medium",
-   "q": "Which Yellowstone geyser is the tallest predictable geyser in the world?",
-   "a": "Grand Geyser",
+   "q": "What's tricky about seeing both of the Yellowstone River's big waterfalls?",
+   "a": "No single spot shows both at once",
    "w": [
-    "Old Faithful",
-    "Steamboat Geyser",
-    "Castle Geyser"
+    "They only flow in spring",
+    "One is underground",
+    "You need a boat to see them"
    ],
-   "f": "Grand erupts in powerful bursts up to about 200 feet. Steamboat goes higher, but nobody can predict when.",
-   "s": "National Park Service: Grand Geyser",
-   "u": "https://www.nps.gov/places/000/grand-geyser.htm"
+   "f": "The canyon bends between the Upper and Lower Falls.",
+   "s": "National Park Service: Canyon Village",
+   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+  },
+  {
+   "id": "ys-166",
+   "d": "easy",
+   "q": "A side hike off the Fairy Falls Trail leads to an overlook of which famous hot spring?",
+   "a": "Grand Prismatic Spring",
+   "w": [
+    "Morning Glory Pool",
+    "Dragon's Mouth Spring",
+    "Mammoth Hot Springs"
+   ],
+   "f": "Grand Prismatic is Yellowstone's largest hot spring.",
+   "s": "National Park Service: Madison",
+   "u": "https://www.nps.gov/yell/planyourvisit/madisonplan.htm"
+  },
+  {
+   "id": "ys-190",
+   "d": "medium",
+   "q": "Yellowstone's eruption 2.1 million years ago was about how many times bigger than Mount St. Helens in 1980?",
+   "a": "6,000 times",
+   "w": [
+    "6 times",
+    "60 times",
+    "6 million times"
+   ],
+   "f": "Yellowstone has had three huge caldera-forming eruptions.",
+   "s": "National Park Service: Volcano",
+   "u": "https://www.nps.gov/yell/learn/nature/volcano.htm"
+  },
+  {
+   "id": "ys-164",
+   "d": "hard",
+   "q": "About how many miles of paved roads are in Yellowstone?",
+   "a": "392 miles",
+   "w": [
+    "42 miles",
+    "1,100 miles",
+    "2,500 miles"
+   ],
+   "f": "The park covers about 3,472 square miles.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
   {
    "id": "ys-117",
@@ -1654,32 +814,214 @@
    "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
   {
-   "id": "ys-015",
-   "q": "Which group took charge of Yellowstone in 1886?",
-   "a": "The U.S. Army",
+   "id": "ys-002",
+   "q": "What is the highest point in Yellowstone National Park?",
+   "a": "Eagle Peak",
    "w": [
-    "The State of Wyoming",
-    "The Northern Pacific Railway",
-    "The U.S. Forest Service"
+    "Mount Washburn",
+    "Electric Peak",
+    "Grand Teton"
    ],
-   "f": "The Army arrived on August 20, 1886, and later built Fort Yellowstone at Mammoth. Many of its red-roofed buildings are still in use.",
-   "s": "National Park Service: Birth of a National Park",
-   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
+   "f": "Eagle Peak reaches 11,358 feet. The park's lowest point is Reese Creek, at 5,282 feet.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
    "d": "medium"
   },
   {
-   "id": "ys-099",
-   "d": "hard",
-   "q": "Who led the cavalry that took charge of Yellowstone in 1886?",
-   "a": "Captain Moses Harris",
+   "id": "ys-138",
+   "d": "easy",
+   "q": "What does Yellowstone recommend each hiker carry in bear country?",
+   "a": "Bear spray",
    "w": [
-    "General George Custer",
-    "Lt. Gustavus Doane",
-    "Captain Hiram Chittenden"
+    "A whistle only",
+    "A bell",
+    "Bug spray"
    ],
-   "f": "He arrived with 50 men, fought fires and set the first strict rules to protect the park.",
-   "s": "National Park Service: Captain Moses Harris",
-   "u": "https://www.nps.gov/yell/blogs/the-superintendents-captain-moses-harris.htm"
+   "f": "Carry it where you can reach it fast, like a chest or hip holster, not inside your pack.",
+   "s": "National Park Service: Yellowstone Safety",
+   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+  },
+  {
+   "id": "ys-124",
+   "d": "medium",
+   "q": "Rangers predict Old Faithful's next eruption mostly by measuring what?",
+   "a": "How long the last eruption lasted",
+   "w": [
+    "The air temperature",
+    "The phase of the moon",
+    "How many people are watching"
+   ],
+   "f": "Longer eruptions are followed by longer waits until the next one.",
+   "s": "National Park Service: Old Faithful Virtual Visitor Center",
+   "u": "https://www.nps.gov/features/yell/ofvec/exhibits/eruption/prediction/predict8.htm"
+  },
+  {
+   "id": "ys-203",
+   "d": "hard",
+   "q": "What is the highest temperature ever recorded in a Yellowstone geothermal area?",
+   "a": "459°F",
+   "w": [
+    "212°F",
+    "300°F",
+    "1,000°F"
+   ],
+   "f": "It was measured in a drill hole at Norris, just 1,087 feet below the surface.",
+   "s": "National Park Service: Norris Geyser Basin",
+   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm"
+  },
+  {
+   "id": "ys-056",
+   "q": "Which is Yellowstone's hottest thermal area?",
+   "a": "Norris Geyser Basin",
+   "w": [
+    "Upper Geyser Basin",
+    "West Thumb Geyser Basin",
+    "Mammoth Hot Springs"
+   ],
+   "f": "A scientific drill hole at Norris recorded 459°F just 1,087 feet below the surface, the highest temperature measured in any Yellowstone thermal area.",
+   "s": "National Park Service: Norris Geyser Basin",
+   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-089",
+   "q": "What makes many lodgepole pine cones open up and release their seeds?",
+   "a": "The heat of a fire",
+   "w": [
+    "Freezing winter nights",
+    "Spring rain",
+    "Squirrels chewing them"
+   ],
+   "f": "These cones are sealed shut with resin that melts at about 113°F, so a burned forest quickly reseeds itself.",
+   "s": "National Park Service: Ecological Consequences of Fire",
+   "u": "https://www.nps.gov/yell/learn/nature/ecological-consequences-of-fire.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-092",
+   "d": "hard",
+   "q": "About how often does Grand Geyser erupt?",
+   "a": "Every 7 to 15 hours",
+   "w": [
+    "Every 15 minutes",
+    "Every 3 days",
+    "Once a month"
+   ],
+   "f": "Each eruption lasts 9 to 12 minutes, so rangers post predictions to help visitors catch it.",
+   "s": "National Park Service: Grand Geyser Stop",
+   "u": "https://www.nps.gov/features/yell/tours/oldfaithful/grandg.htm"
+  },
+  {
+   "id": "ys-140",
+   "d": "medium",
+   "q": "About how high can a bison jump?",
+   "a": "About 5 feet",
+   "w": [
+    "They can't jump",
+    "About 1 foot",
+    "About 12 feet"
+   ],
+   "f": "Bison can also run up to 35 mph, so give them plenty of room.",
+   "s": "National Park Service: Bison",
+   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
+  },
+  {
+   "id": "ys-154",
+   "d": "easy",
+   "q": "Which animal has injured more people in Yellowstone than any other?",
+   "a": "Bison",
+   "w": [
+    "Grizzly bear",
+    "Gray wolf",
+    "Moose"
+   ],
+   "f": "Stay at least 25 yards away from bison and elk.",
+   "s": "National Park Service: Safety",
+   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+  },
+  {
+   "id": "ys-039",
+   "q": "What words are carved on the Roosevelt Arch at the North Entrance?",
+   "a": "For the benefit and enjoyment of the people",
+   "w": [
+    "This land is your land",
+    "Preserve and protect forever",
+    "Gateway to Wonderland"
+   ],
+   "f": "President Theodore Roosevelt placed the arch's cornerstone in 1903, and you can still drive through it all year.",
+   "s": "National Park Service: Mammoth Hot Springs and the North",
+   "u": "https://www.nps.gov/yell/planyourvisit/explore-mammoth.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-177",
+   "d": "hard",
+   "q": "In 1902, after poachers nearly wiped out Yellowstone's herd, the U.S. Army brought in how many bison?",
+   "a": "21",
+   "w": [
+    "3",
+    "210",
+    "2,100"
+   ],
+   "f": "The bison came from two private herds. Poachers had cut the park's herd to about two dozen animals.",
+   "s": "National Park Service: Bison",
+   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
+  },
+  {
+   "id": "ys-110",
+   "d": "medium",
+   "q": "Mystic Falls, near Biscuit Basin, drops about how far?",
+   "a": "70 feet",
+   "w": [
+    "7 feet",
+    "300 feet",
+    "700 feet"
+   ],
+   "f": "It's on the Little Firehole River, a short hike from the Old Faithful area.",
+   "s": "National Park Service: Mystic Falls Trail",
+   "u": "https://www.nps.gov/thingstodo/yell-trail-mystic-falls.htm"
+  },
+  {
+   "id": "ys-145",
+   "d": "easy",
+   "q": "When a bison rolls around in the dirt, what is it called?",
+   "a": "Wallowing",
+   "w": [
+    "Grazing",
+    "Rutting",
+    "Bugling"
+   ],
+   "f": "Wallowing keeps biting flies away and rubs off shedding fur. Bulls also wallow during mating season to show off.",
+   "s": "National Park Service: Bison",
+   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
+  },
+  {
+   "id": "ys-028",
+   "q": "Roughly how often does Old Faithful erupt these days?",
+   "a": "About every 100 minutes",
+   "w": [
+    "Every 15 minutes",
+    "Every 6 hours",
+    "Once a day"
+   ],
+   "f": "As of January 2025, the median wait between eruptions was 102 minutes (give or take 10). Intervals ranged from 54 to 118 minutes.",
+   "s": "National Park Service: Old Faithful",
+   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-133",
+   "d": "hard",
+   "q": "About how many kinds of birds have been recorded in Yellowstone?",
+   "a": "About 330",
+   "w": [
+    "About 30",
+    "About 1,000",
+    "About 3,000"
+   ],
+   "f": "About 150 of them nest in the park.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
   {
    "id": "ys-168",
@@ -1696,18 +1038,88 @@
    "u": "https://www.nps.gov/yell/planyourvisit/westthumbgrantvillage.htm"
   },
   {
-   "id": "ys-161",
+   "id": "ys-156",
    "d": "medium",
-   "q": "About how tall is the ceiling of the Old Faithful Inn's lobby?",
-   "a": "65 feet",
+   "q": "Yellowstone's designated swimming area is on which river?",
+   "a": "The Firehole River",
    "w": [
-    "15 feet",
-    "30 feet",
-    "150 feet"
+    "The Yellowstone River",
+    "The Lamar River",
+    "The Gibbon River"
    ],
-   "f": "The lobby's centerpiece is a massive rhyolite fireplace.",
-   "s": "National Park Service: Explore Old Faithful",
-   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+   "f": "The Firehole Swim Area is off Firehole Canyon Drive, about 2 miles south of Madison Junction. Check that it's open before you go.",
+   "s": "National Park Service: Swimming",
+   "u": "https://www.nps.gov/yell/planyourvisit/swimming.htm"
+  },
+  {
+   "id": "ys-066",
+   "q": "About how long is the Grand Canyon of the Yellowstone?",
+   "a": "About 20 miles",
+   "w": [
+    "About 2 miles",
+    "About 75 miles",
+    "About 277 miles"
+   ],
+   "f": "It runs from the Upper Falls to the Tower Fall area and is 800 to 1,200 feet deep.",
+   "s": "National Park Service: Grand Canyon of the Yellowstone",
+   "u": "https://www.nps.gov/yell/learn/nature/grand-canyon.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-103",
+   "d": "medium",
+   "q": "Which Upper Geyser Basin geyser has a cone thousands of years old and may be the oldest there?",
+   "a": "Castle Geyser",
+   "w": [
+    "Old Faithful",
+    "Daisy Geyser",
+    "Riverside Geyser"
+   ],
+   "f": "Its cone and the platform beneath it form one of the largest geyser deposits in the world.",
+   "s": "National Park Service: Castle Geyser",
+   "u": "https://www.nps.gov/places/000/castle-geyser.htm"
+  },
+  {
+   "id": "ys-171",
+   "d": "easy",
+   "q": "Which of the Yellowstone River's two big waterfalls is taller?",
+   "a": "Lower Falls",
+   "w": [
+    "Upper Falls",
+    "They're the same height",
+    "Tower Fall"
+   ],
+   "f": "Lower Falls drops 308 feet.",
+   "s": "National Park Service: Canyon Village",
+   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+  },
+  {
+   "id": "ys-082",
+   "q": "Which animal lives in Yellowstone today but is NOT native to the Greater Yellowstone area?",
+   "a": "Mountain goat",
+   "w": [
+    "Bighorn sheep",
+    "Moose",
+    "Pronghorn"
+   ],
+   "f": "They descend from goats released in Montana mountain ranges in the 1940s and 1950s, and they reached the park in the 1990s.",
+   "s": "National Park Service: Mountain Goat",
+   "u": "https://www.nps.gov/yell/learn/nature/mountain-goat.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-054",
+   "q": "What is the largest hot spring in Yellowstone?",
+   "a": "Grand Prismatic Spring",
+   "w": [
+    "Morning Glory Pool",
+    "Mammoth Hot Springs",
+    "Abyss Pool"
+   ],
+   "f": "Grand Prismatic is 200 to 330 feet across and more than 121 feet deep. Its rainbow rings come from heat-loving microbes called thermophiles.",
+   "s": "National Park Service: Grand Prismatic Spring",
+   "u": "https://www.nps.gov/places/000/grand-prismatic-spring.htm",
+   "d": "easy"
   },
   {
    "id": "ys-101",
@@ -1724,60 +1136,144 @@
    "u": "https://www.nps.gov/articles/yell-wildlife-bear-food-habits.htm"
   },
   {
-   "id": "ys-183",
-   "d": "easy",
-   "q": "What happens to a river otter's ears and nostrils when it dives?",
-   "a": "They close",
+   "id": "ys-010",
+   "q": "Isa Lake, on the Continental Divide at Craig Pass, was once probably the only lake on Earth to drain naturally into what?",
+   "a": "Two oceans",
    "w": [
-    "They fill with water",
-    "They glow",
-    "Nothing changes"
+    "An underground cave",
+    "A geyser",
+    "Two countries"
    ],
-   "f": "Otters can swim underwater at up to 6 mph and slide over snow and ice at up to 15 mph.",
-   "s": "National Park Service: River Otter",
-   "u": "https://www.nps.gov/yell/learn/nature/river-otter.htm"
-  },
-  {
-   "id": "ys-189",
-   "d": "medium",
-   "q": "Pronghorn are often called antelope, but true antelope live where?",
-   "a": "Africa and southeast Asia",
-   "w": [
-    "North America",
-    "South America",
-    "Australia"
-   ],
-   "f": "Pronghorn evolved in North America about 20 million years ago.",
-   "s": "National Park Service: Pronghorn",
-   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
-  },
-  {
-   "id": "ys-080",
-   "q": "Which feature of Yellowstone's Old Faithful Visitor Education Center helps protect the land around it?",
-   "a": "It's a LEED-certified green building",
-   "w": [
-    "It floats on the river",
-    "It's built underground",
-    "It runs on geyser steam"
-   ],
-   "f": "It's also where you can check the next predicted eruption times.",
-   "s": "National Park Service: Old Faithful Visitor Education Center",
-   "u": "https://www.nps.gov/yell/planyourvisit/oldfaithfulvec.htm",
+   "f": "The NPS says this may now happen only at peak snowmelt after winters with deep snow.",
+   "s": "National Park Service: Isa Lake",
+   "u": "https://www.nps.gov/places/000/isa-lake.htm",
    "d": "medium"
   },
   {
-   "id": "ys-125",
+   "id": "ys-146",
    "d": "easy",
-   "q": "In fall, what loud call do bull elk make during mating season?",
-   "a": "A bugle",
+   "q": "Which river carved the Grand Canyon of the Yellowstone?",
+   "a": "The Yellowstone River",
    "w": [
-    "A howl",
-    "A roar",
-    "A honk"
+    "The Firehole River",
+    "The Madison River",
+    "The Snake River"
    ],
-   "f": "The rut runs from early September to mid-October. Bulls are aggressive then, so keep your distance.",
-   "s": "National Park Service: Elk",
-   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
+   "f": "The canyon formed by erosion as the river flowed over softer and softer rock.",
+   "s": "National Park Service: Canyon Village",
+   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+  },
+  {
+   "id": "ys-144",
+   "d": "medium",
+   "q": "About how high does Old Faithful usually shoot?",
+   "a": "About 130 feet on average",
+   "w": [
+    "About 30 feet",
+    "About 300 feet",
+    "About 500 feet"
+   ],
+   "f": "Eruptions range from about 106 to 184 feet, last 1.5 to 5 minutes and throw out 3,700 to 8,400 gallons of water.",
+   "s": "National Park Service: Explore Old Faithful",
+   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+  },
+  {
+   "id": "ys-095",
+   "d": "hard",
+   "q": "Which bird plants whitebark pine forests by burying the seeds, a food grizzlies also love?",
+   "a": "Clark's nutcracker",
+   "w": [
+    "Steller's jay",
+    "Gray jay",
+    "Pine grosbeak"
+   ],
+   "f": "The bird carries seeds in a pouch under its tongue and buries them, sometimes miles away.",
+   "s": "National Park Service: Whitebark Pine",
+   "u": "https://www.nps.gov/articles/whitebark-pine-brief.htm"
+  },
+  {
+   "id": "ys-051",
+   "q": "How many entrances does Yellowstone have?",
+   "a": "Five",
+   "w": [
+    "Three",
+    "Four",
+    "Seven"
+   ],
+   "f": "The park has 392 miles of paved roads and more than 15 miles of boardwalk.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-148",
+   "d": "easy",
+   "q": "Which famous South Rim viewpoint looks across the Grand Canyon of the Yellowstone to the Lower Falls?",
+   "a": "Artist Point",
+   "w": [
+    "Lookout Point",
+    "Grand View",
+    "Inspiration Point"
+   ],
+   "f": "From Artist Point you look across the canyon to the 308-foot Lower Falls.",
+   "s": "National Park Service: Canyon Village",
+   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+  },
+  {
+   "id": "ys-122",
+   "d": "hard",
+   "q": "The 1959 Hebgen Lake earthquake near Yellowstone killed how many people?",
+   "a": "28",
+   "w": [
+    "2",
+    "150",
+    "None"
+   ],
+   "f": "A huge landslide in Madison Canyon was part of the disaster.",
+   "s": "U.S. Geological Survey: Hebgen Lake Earthquake",
+   "u": "https://www.usgs.gov/news/60-years-1959-m73-hebgen-lake-earthquake-its-history-and-effects-yellowstone-region"
+  },
+  {
+   "id": "ys-114",
+   "d": "medium",
+   "q": "Yellowstone's West Thumb is about the same size as which famous lake?",
+   "a": "Crater Lake",
+   "w": [
+    "Lake Tahoe",
+    "Lake Superior",
+    "The Great Salt Lake"
+   ],
+   "f": "Both fill calderas left by volcanic eruptions.",
+   "s": "National Park Service: West Thumb and the South",
+   "u": "https://www.nps.gov/yell/planyourvisit/westthumbgrantvillage.htm"
+  },
+  {
+   "id": "ys-196",
+   "d": "easy",
+   "q": "In what month are Yellowstone's coyote pups born?",
+   "a": "April",
+   "w": [
+    "January",
+    "August",
+    "November"
+   ],
+   "f": "A litter usually has 4 to 8 pups, born in dens.",
+   "s": "National Park Service: Coyote",
+   "u": "https://www.nps.gov/yell/learn/nature/coyote.htm"
+  },
+  {
+   "id": "ys-012",
+   "q": "The NPS calls Yellowstone's Lamar Buffalo Ranch the birthplace of what?",
+   "a": "Wildlife conservation",
+   "w": [
+    "The national park idea",
+    "The park ranger",
+    "Fly fishing"
+   ],
+   "f": "It was the first effort to save a wild species through intensive management.",
+   "s": "National Park Service: Lamar Buffalo Ranch",
+   "u": "https://www.nps.gov/places/lamar-buffalo-ranch.htm",
+   "d": "medium"
   },
   {
    "id": "ys-017",
@@ -1808,6 +1304,104 @@
    "u": "https://www.nps.gov/yell/learn/nature/bighorn-sheep.htm"
   },
   {
+   "id": "ys-126",
+   "d": "easy",
+   "q": "In Yellowstone, which animals is it okay to feed?",
+   "a": "None, not even birds or squirrels",
+   "w": [
+    "Only squirrels",
+    "Only birds",
+    "Only bison"
+   ],
+   "f": "Animals that get used to human food can become aggressive and may have to be put down.",
+   "s": "National Park Service: Yellowstone Safety",
+   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+  },
+  {
+   "id": "ys-192",
+   "d": "medium",
+   "q": "Before European American settlement, about how many pronghorn may have lived in North America?",
+   "a": "35 million",
+   "w": [
+    "35,000",
+    "350,000",
+    "3.5 billion"
+   ],
+   "f": "Pronghorn evolved in North America about 20 million years ago.",
+   "s": "National Park Service: Pronghorn",
+   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
+  },
+  {
+   "id": "ys-160",
+   "d": "hard",
+   "q": "About how big is Yellowstone Lake?",
+   "a": "About 132 square miles",
+   "w": [
+    "About 13 square miles",
+    "About 500 square miles",
+    "About 1,300 square miles"
+   ],
+   "f": "It has the largest population of wild cutthroat trout in North America.",
+   "s": "National Park Service: Yellowstone Lake",
+   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm"
+  },
+  {
+   "id": "ys-019",
+   "q": "Yellowstone's colorful bubbling mudpots are sometimes called what?",
+   "a": "Paint pots",
+   "w": [
+    "Mud mirrors",
+    "Clay kettles",
+    "Soap pits"
+   ],
+   "f": "Minerals in the mud give mudpots so many colors that they earned the nickname 'paint pots.'",
+   "s": "National Park Service: Hydrothermal Features",
+   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-100",
+   "d": "medium",
+   "q": "About how much snow falls in Yellowstone in an average year?",
+   "a": "About 150 inches",
+   "w": [
+    "About 15 inches",
+    "About 50 inches",
+    "About 1,000 inches"
+   ],
+   "f": "Higher elevations can get double that.",
+   "s": "National Park Service: Yellowstone Weather",
+   "u": "https://www.nps.gov/yell/planyourvisit/weather.htm"
+  },
+  {
+   "id": "ys-030",
+   "q": "In 1901, about how many bison were counted in Yellowstone?",
+   "a": "About 25",
+   "w": [
+    "About 250",
+    "About 2,500",
+    "About 25,000"
+   ],
+   "f": "Congress then paid to buy 21 bison from private owners, and they were raised in the Lamar Valley to rebuild the herd.",
+   "s": "National Park Service: Lamar Buffalo Ranch",
+   "u": "https://www.nps.gov/places/lamar-buffalo-ranch.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-184",
+   "d": "medium",
+   "q": "A mature bull elk's antlers can grow about how fast?",
+   "a": "Two-thirds of an inch a day",
+   "w": [
+    "An inch a month",
+    "A foot a day",
+    "Half an inch a year"
+   ],
+   "f": "A bull elk weighs about 700 pounds and stands about 5 feet tall at the shoulder.",
+   "s": "National Park Service: Elk",
+   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
+  },
+  {
    "id": "ys-084",
    "q": "How do most visitors reach Old Faithful in winter?",
    "a": "On a guided snowcoach or snowmobile",
@@ -1822,46 +1416,872 @@
    "d": "easy"
   },
   {
-   "id": "ys-177",
-   "d": "hard",
-   "q": "In 1902, after poachers nearly wiped out Yellowstone's herd, the U.S. Army brought in how many bison?",
-   "a": "21",
+   "id": "ys-167",
+   "d": "medium",
+   "q": "Grand Prismatic Spring is in which geyser basin?",
+   "a": "Midway Geyser Basin",
    "w": [
-    "3",
-    "210",
-    "2,100"
+    "Upper Geyser Basin",
+    "Norris Geyser Basin",
+    "West Thumb Geyser Basin"
    ],
-   "f": "The bison came from two private herds. Poachers had cut the park's herd to about two dozen animals.",
+   "f": "The NPS calls it perhaps the most photographed hot spring in the park.",
+   "s": "National Park Service: Madison",
+   "u": "https://www.nps.gov/yell/planyourvisit/madisonplan.htm"
+  },
+  {
+   "id": "ys-155",
+   "d": "easy",
+   "q": "What gives Yellowstone's mudpots their rotten-egg smell?",
+   "a": "Hydrogen sulfide gas",
+   "w": [
+    "Rotting plants",
+    "Bison dung",
+    "Carbon dioxide"
+   ],
+   "f": "Mudpots are acidic hot springs that dissolve the rock around them into bubbling mud.",
+   "s": "National Park Service: Hydrothermal Features",
+   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
+  },
+  {
+   "id": "ys-048",
+   "q": "French traders gave the Yellowstone River what name?",
+   "a": "Roche Jaune",
+   "w": [
+    "Pierre Dorée",
+    "Mont Jaune",
+    "Rivière d'Or"
+   ],
+   "f": "The Hidatsa named the river for the yellow sandstone bluffs along it in eastern Montana. French traders translated that name as 'Roche Jaune,' which means 'yellow rock.'",
+   "s": "National Park Service: Missouri/Yellowstone Confluence",
+   "u": "https://www.nps.gov/places/missouri-yellowstone-confluence.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-081",
+   "q": "In 1872, Congress paid $10,000 for Thomas Moran's huge painting of what?",
+   "a": "The Grand Canyon of the Yellowstone",
+   "w": [
+    "Old Faithful",
+    "Yellowstone Lake",
+    "The Tetons"
+   ],
+   "f": "The 7-by-12-foot canvas was bought just months after Yellowstone became a park and hung in the U.S. Capitol.",
+   "s": "National Park Service: Artist Point",
+   "u": "https://www.nps.gov/places/000/grand-canyon-of-the-yellowstone-artist-point.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-109",
+   "d": "easy",
+   "q": "Yellowstone's geysers and hot springs are powered by heat from what?",
+   "a": "An active volcano",
+   "w": [
+    "The sun",
+    "Underground coal fires",
+    "A meteor crater"
+   ],
+   "f": "Yellowstone sits on one of the world's largest volcanic calderas.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-080",
+   "q": "Which feature of Yellowstone's Old Faithful Visitor Education Center helps protect the land around it?",
+   "a": "It's a LEED-certified green building",
+   "w": [
+    "It floats on the river",
+    "It's built underground",
+    "It runs on geyser steam"
+   ],
+   "f": "It's also where you can check the next predicted eruption times.",
+   "s": "National Park Service: Old Faithful Visitor Education Center",
+   "u": "https://www.nps.gov/yell/planyourvisit/oldfaithfulvec.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-037",
+   "q": "In 1959, a magnitude 7.3 earthquake struck just west of Yellowstone near which lake?",
+   "a": "Hebgen Lake",
+   "w": [
+    "Yellowstone Lake",
+    "Jackson Lake",
+    "Flathead Lake"
+   ],
+   "f": "By the next day, at least 289 springs in the Firehole River basins had erupted as geysers, and 160 of them had no record of ever erupting before.",
+   "s": "U.S. Geological Survey",
+   "u": "https://www.usgs.gov/news/60-years-1959-m73-hebgen-lake-earthquake-its-history-and-effects-yellowstone-region",
+   "d": "hard"
+  },
+  {
+   "id": "ys-187",
+   "d": "medium",
+   "q": "How far can Yellowstone's bison migrate between their summer and winter ranges?",
+   "a": "Up to 70 miles",
+   "w": [
+    "Up to 2 miles",
+    "Up to 700 miles",
+    "Up to 2,000 miles"
+   ],
+   "f": "Yellowstone's bison are the nation's largest population on public land.",
    "s": "National Park Service: Bison",
    "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
   },
   {
-   "id": "ys-039",
-   "q": "What words are carved on the Roosevelt Arch at the North Entrance?",
-   "a": "For the benefit and enjoyment of the people",
+   "id": "ys-136",
+   "d": "easy",
+   "q": "What is the largest land mammal in North America, often seen in Yellowstone?",
+   "a": "Bison",
    "w": [
-    "This land is your land",
-    "Preserve and protect forever",
-    "Gateway to Wonderland"
+    "Moose",
+    "Grizzly bear",
+    "Elk"
    ],
-   "f": "President Theodore Roosevelt placed the arch's cornerstone in 1903, and you can still drive through it all year.",
+   "f": "Bulls can weigh about 2,000 pounds, and cows about half that.",
+   "s": "National Park Service: Basic Facts About Bison",
+   "u": "https://www.nps.gov/subjects/bison/bison-facts.htm"
+  },
+  {
+   "id": "ys-026",
+   "q": "How many Native American tribes have historic ties to Yellowstone?",
+   "a": "27",
+   "w": [
+    "3",
+    "9",
+    "62"
+   ],
+   "f": "Yellowstone also has more than 1,800 known archeological sites.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-131",
+   "d": "medium",
+   "q": "About how many miles of hiking trails does Yellowstone have?",
+   "a": "About 1,100",
+   "w": [
+    "About 50",
+    "About 300",
+    "About 10,000"
+   ],
+   "f": "There are also 92 trailheads and nearly 300 backcountry campsites.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-179",
+   "d": "easy",
+   "q": "Which type of hydrothermal feature is the most common in Yellowstone?",
+   "a": "Hot springs",
+   "w": [
+    "Geysers",
+    "Mudpots",
+    "Fumaroles"
+   ],
+   "f": "Some hot springs can even explode and act like geysers.",
+   "s": "National Park Service: Hot Springs",
+   "u": "https://www.nps.gov/yell/learn/nature/hotsprings.htm"
+  },
+  {
+   "id": "ys-194",
+   "d": "medium",
+   "q": "Which year holds Yellowstone's record for the most visits?",
+   "a": "2021",
+   "w": [
+    "1972",
+    "1988",
+    "2010"
+   ],
+   "f": "The park recorded more than 4.86 million visits that year.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-061",
+   "q": "About how old are the fossil forests on Yellowstone's Specimen Ridge?",
+   "a": "About 50 million years",
+   "w": [
+    "About 5,000 years",
+    "About 500,000 years",
+    "About 500 million years"
+   ],
+   "f": "Scientists have counted at least 27 layers of fossil trees stacked in the ridge, many still standing upright.",
+   "s": "National Park Service: Fossil Plants of Yellowstone",
+   "u": "https://www.nps.gov/articles/000/the-incredible-fossil-plants-of-yellowstone-national-park.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-189",
+   "d": "medium",
+   "q": "Pronghorn are often called antelope, but true antelope live where?",
+   "a": "Africa and southeast Asia",
+   "w": [
+    "North America",
+    "South America",
+    "Australia"
+   ],
+   "f": "Pronghorn evolved in North America about 20 million years ago.",
+   "s": "National Park Service: Pronghorn",
+   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
+  },
+  {
+   "id": "ys-115",
+   "d": "easy",
+   "q": "How many kinds of bears live in Yellowstone?",
+   "a": "Two: grizzly and black bears",
+   "w": [
+    "One: grizzly bears",
+    "Three: grizzly, black and polar bears",
+    "None"
+   ],
+   "f": "Yellowstone has 67 kinds of mammals, including both bear species.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-044",
+   "q": "Which gateway town sits at Yellowstone's North Entrance?",
+   "a": "Gardiner, Montana",
+   "w": [
+    "Bozeman, Montana",
+    "Cody, Wyoming",
+    "Jackson, Wyoming"
+   ],
+   "f": "The North Entrance is marked by the Roosevelt Arch, and Gardiner is also home to the park's Heritage and Research Center.",
    "s": "National Park Service: Mammoth Hot Springs and the North",
    "u": "https://www.nps.gov/yell/planyourvisit/explore-mammoth.htm",
    "d": "medium"
   },
   {
-   "id": "ys-088",
-   "q": "How did the cutthroat trout get its name?",
-   "a": "From a red slash under its jaw",
+   "id": "ys-049",
+   "q": "Whose photographs, along with Thomas Moran's paintings, helped convince Congress to protect Yellowstone?",
+   "a": "William Henry Jackson",
    "w": [
-    "From its sharp teeth",
-    "From fighting other fish",
-    "From an old fishing knife"
+    "Ansel Adams",
+    "Mathew Brady",
+    "Edward Curtis"
    ],
-   "f": "Yellowstone's native cutthroat also have dark spots, mostly toward the tail.",
-   "s": "National Park Service: Yellowstone Trout Facts",
-   "u": "https://www.nps.gov/yell/learn/ys-25-1-yellowstone-trout-facts.htm",
+   "f": "Jackson's photographs and Moran's paintings showed lawmakers back East what the West really looked like.",
+   "s": "National Park Service: Birth of a National Park",
+   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-162",
+   "d": "easy",
+   "q": "Which central Yellowstone valley is one of the best places to see big herds of bison?",
+   "a": "Hayden Valley",
+   "w": [
+    "Paradise Valley",
+    "Firehole Canyon",
+    "Gardner Canyon"
+   ],
+   "f": "Large herds gather there in spring, early summer and during the August rut.",
+   "s": "National Park Service: Canyon Village",
+   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+  },
+  {
+   "id": "ys-068",
+   "q": "The West Thumb of Yellowstone Lake is a caldera inside what?",
+   "a": "Another caldera",
+   "w": [
+    "A glacier valley",
+    "A meteor crater",
+    "An old riverbed"
+   ],
+   "f": "An eruption about 174,000 years ago created West Thumb, which is about the same size as Oregon's Crater Lake.",
+   "s": "National Park Service: West Thumb and the South",
+   "u": "https://www.nps.gov/yell/planyourvisit/westthumbgrantvillage.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-119",
+   "d": "easy",
+   "q": "Which Yellowstone valley is the world's top spot for watching wild wolves?",
+   "a": "Lamar Valley",
+   "w": [
+    "Hayden Valley",
+    "Paradise Valley",
+    "Death Valley"
+   ],
+   "f": "Wolves have been watched there since they returned in 1995. Early morning and evening are best.",
+   "s": "National Park Service: A Peak Experience Watching Wolves",
+   "u": "https://www.nps.gov/yell/learn/ys-24-1-a-peak-experience-watching-wolves-in-yellowstone-national-park.htm"
+  },
+  {
+   "id": "ys-062",
+   "q": "How fast can Yellowstone's pronghorn sprint?",
+   "a": "45 to 50 mph",
+   "w": [
+    "15 to 20 mph",
+    "25 to 30 mph",
+    "80 to 90 mph"
+   ],
+   "f": "That speed may be left over from a time when pronghorn had to outrun an American cheetah, which is now extinct.",
+   "s": "National Park Service: Pronghorn",
+   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-052",
+   "q": "Obsidian from Yellowstone's Obsidian Cliff has been found as far away as which region?",
+   "a": "The Ohio River Valley",
+   "w": [
+    "Florida",
+    "New England",
+    "The Yucatán"
+   ],
+   "f": "It's the source of about 90% of the obsidian found at Hopewell mound sites in the Ohio River Valley.",
+   "s": "National Park Service: Obsidian Cliff",
+   "u": "https://www.nps.gov/yell/learn/historyculture/obsidiancliff.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-104",
+   "d": "medium",
+   "q": "How thick can the ice on Yellowstone Lake get in winter?",
+   "a": "More than 2 feet",
+   "w": [
+    "About 1 inch",
+    "About 6 inches",
+    "It never freezes"
+   ],
+   "f": "The lake usually freezes in late December or early January and thaws in late May or early June.",
+   "s": "National Park Service: Yellowstone Lake",
+   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm"
+  },
+  {
+   "id": "ys-129",
+   "d": "easy",
+   "q": "What is the soft, fuzzy skin that covers a bull elk's new antlers while they grow?",
+   "a": "Velvet",
+   "w": [
+    "Felt",
+    "Fleece",
+    "Moss"
+   ],
+   "f": "The velvet is full of blood vessels that build the antler. Bulls rub it off by late summer.",
+   "s": "National Park Service: Elk",
+   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
+  },
+  {
+   "id": "ys-060",
+   "q": "About how often does Yellowstone's Lone Star Geyser erupt?",
+   "a": "About every 3 hours",
+   "w": [
+    "About every 10 minutes",
+    "About once a week",
+    "About once a year"
+   ],
+   "f": "It shoots 30 to 45 feet high from a 12-foot cone, at the end of a flat trail you can walk or bike.",
+   "s": "National Park Service: Lone Star Geyser Trail",
+   "u": "https://www.nps.gov/thingstodo/yell-trail-lone-star-geyser.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-015",
+   "q": "Which group took charge of Yellowstone in 1886?",
+   "a": "The U.S. Army",
+   "w": [
+    "The State of Wyoming",
+    "The Northern Pacific Railway",
+    "The U.S. Forest Service"
+   ],
+   "f": "The Army arrived on August 20, 1886, and later built Fort Yellowstone at Mammoth. Many of its red-roofed buildings are still in use.",
+   "s": "National Park Service: Birth of a National Park",
+   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-108",
+   "d": "easy",
+   "q": "Which clever Yellowstone bird has learned to unzip backpacks to steal food?",
+   "a": "Raven",
+   "w": [
+    "Bald eagle",
+    "Magpie",
+    "Pelican"
+   ],
+   "f": "Ravens have figured out many zippers and buckles, so never leave a pack with food unattended.",
+   "s": "National Park Service: Raven",
+   "u": "https://www.nps.gov/yell/learn/nature/raven.htm"
+  },
+  {
+   "id": "ys-055",
+   "q": "Which Yellowstone entrance is open to regular cars all year?",
+   "a": "North Entrance",
+   "w": [
+    "West Entrance",
+    "East Entrance",
+    "South Entrance"
+   ],
+   "f": "The only road usually open to regular vehicles all year runs from the North Entrance at Gardiner, Montana, through Tower Junction to Cooke City.",
+   "s": "National Park Service: Park Roads",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkroads.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-005",
+   "q": "About how much of Yellowstone burned in the fires of 1988?",
+   "a": "About 36%",
+   "w": [
+    "About 5%",
+    "About 60%",
+    "About 90%"
+   ],
+   "f": "In total, 793,880 acres of the park burned that summer.",
+   "s": "National Park Service: 1988 Fires",
+   "u": "https://www.nps.gov/yell/learn/nature/1988-fires.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-173",
+   "d": "medium",
+   "q": "Besides grizzly bears, which Yellowstone animal is listed as threatened?",
+   "a": "Canada lynx",
+   "w": [
+    "Bison",
+    "Gray wolf",
+    "Bald eagle"
+   ],
+   "f": "Yellowstone is home to 67 species of mammals.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-085",
+   "q": "How did Yellowstone's Electric Peak get its name?",
+   "a": "Climbers got caught in a lightning storm near its top",
+   "w": [
+    "It has a power line on top",
+    "It glows at night",
+    "A mining company named it"
+   ],
+   "f": "Henry Gannett of the 1872 Hayden Survey was so shaken by the storm that he named the 10,969-foot peak for it.",
+   "s": "National Park Service: Electric Peak",
+   "u": "https://www.nps.gov/yell/blogs/electric-peak.htm",
    "d": "easy"
+  },
+  {
+   "id": "ys-202",
+   "d": "medium",
+   "q": "About how much of Yellowstone is covered by water?",
+   "a": "About 5%",
+   "w": [
+    "About 25%",
+    "About 50%",
+    "Less than 1%"
+   ],
+   "f": "About 15% is grassland and 80% is forest.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-063",
+   "q": "Which Yellowstone lake is thought to be the largest lake in the lower 48 states that you can't reach by road?",
+   "a": "Shoshone Lake",
+   "w": [
+    "Lewis Lake",
+    "Heart Lake",
+    "Yellowstone Lake"
+   ],
+   "f": "Paddlers reach it from Lewis Lake. Motorboats aren't allowed on it.",
+   "s": "National Park Service: Shoshone Lake",
+   "u": "https://www.nps.gov/yell/learn/nature/shoshone-lake.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-174",
+   "d": "easy",
+   "q": "Coyotes are known by what nickname?",
+   "a": "Song dogs",
+   "w": [
+    "Ghost wolves",
+    "Prairie foxes",
+    "Moon cats"
+   ],
+   "f": "A coyote is about one-third the size of a wolf.",
+   "s": "National Park Service: Coyote",
+   "u": "https://www.nps.gov/yell/learn/nature/coyote.htm"
+  },
+  {
+   "id": "ys-024",
+   "q": "Yellowstone is larger than which two states combined?",
+   "a": "Rhode Island and Delaware",
+   "w": [
+    "Connecticut and Delaware",
+    "New Jersey and Rhode Island",
+    "Vermont and New Hampshire"
+   ],
+   "f": "The park covers 3,472 square miles, or about 2.2 million acres.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-003",
+   "q": "About how many earthquakes does Yellowstone have each year?",
+   "a": "1,000 to 3,000",
+   "w": [
+    "About 10",
+    "About 100",
+    "More than 50,000"
+   ],
+   "f": "Yellowstone sits on an active volcano and has one of the world's largest calderas, about 45 by 30 miles.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-094",
+   "d": "medium",
+   "q": "Why does Yellowstone's Emerald Pool look green?",
+   "a": "Yellow microbes mixed with blue water",
+   "w": [
+    "Green dye from minerals",
+    "Algae from the river",
+    "Reflection of the forest"
+   ],
+   "f": "Microbes create many of Yellowstone's colors. As pools cool, they can turn orange and murky.",
+   "s": "National Park Service: Emerald Pool",
+   "u": "https://www.nps.gov/places/000/emerald-pool.htm"
+  },
+  {
+   "id": "ys-077",
+   "q": "Yellowstone's Roosevelt Lodge, finished in 1920, is built from what?",
+   "a": "Unpeeled logs",
+   "w": [
+    "Stone blocks",
+    "Adobe bricks",
+    "Steel and glass"
+   ],
+   "f": "Theodore Roosevelt camped nearby in 1903, though not at the lodge site itself.",
+   "s": "National Park Service: Roosevelt Lodge",
+   "u": "https://www.nps.gov/places/000/roosevelt-lodge.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-135",
+   "d": "medium",
+   "q": "A healthy bull elk's antlers weigh about how much per pair?",
+   "a": "About 30 pounds",
+   "w": [
+    "About 3 pounds",
+    "About 100 pounds",
+    "About 300 pounds"
+   ],
+   "f": "They can be almost 6 feet wide.",
+   "s": "National Park Service: Elk",
+   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
+  },
+  {
+   "id": "ys-102",
+   "d": "hard",
+   "q": "How much did Congress set aside for the 1871 Hayden survey of Yellowstone?",
+   "a": "$40,000",
+   "w": [
+    "$400",
+    "$4,000",
+    "$4 million"
+   ],
+   "f": "The survey's report, photos and paintings helped convince Congress to create the park in 1872.",
+   "s": "National Park Service: National Parks, The American Experience",
+   "u": "https://www.nps.gov/parkhistory/online_books/runte1/chap2.htm"
+  },
+  {
+   "id": "ys-186",
+   "d": "easy",
+   "q": "When Yellowstone's Ear Spring erupted in 2018, what came shooting out?",
+   "a": "Coins and trash dating back to the 1930s",
+   "w": [
+    "Gold nuggets",
+    "Dinosaur bones",
+    "Fish"
+   ],
+   "f": "Never throw anything into a hot spring.",
+   "s": "National Park Service: Hydrothermal Systems",
+   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-systems.htm"
+  },
+  {
+   "id": "ys-199",
+   "d": "medium",
+   "q": "What is the average January temperature at Mammoth Hot Springs?",
+   "a": "9°F",
+   "w": [
+    "32°F",
+    "−30°F",
+    "45°F"
+   ],
+   "f": "In July, Mammoth averages 80°F.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-183",
+   "d": "easy",
+   "q": "What happens to a river otter's ears and nostrils when it dives?",
+   "a": "They close",
+   "w": [
+    "They fill with water",
+    "They glow",
+    "Nothing changes"
+   ],
+   "f": "Otters can swim underwater at up to 6 mph and slide over snow and ice at up to 15 mph.",
+   "s": "National Park Service: River Otter",
+   "u": "https://www.nps.gov/yell/learn/nature/river-otter.htm"
+  },
+  {
+   "id": "ys-091",
+   "q": "Nearly all of Yellowstone's beaver colonies are found near which plant?",
+   "a": "Willow",
+   "w": [
+    "Aspen",
+    "Lodgepole pine",
+    "Sagebrush"
+   ],
+   "f": "Willow grows back quickly after beavers cut it. The park estimated 121 beaver colonies in 2024.",
+   "s": "National Park Service: Beaver",
+   "u": "https://www.nps.gov/yell/learn/nature/beaver.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-198",
+   "d": "hard",
+   "q": "Ash from Yellowstone's eruption 2.1 million years ago reached as far away as which state?",
+   "a": "Missouri",
+   "w": [
+    "Maine",
+    "Florida",
+    "Alaska"
+   ],
+   "f": "The ash coated 5,790 square miles.",
+   "s": "National Park Service: Volcano",
+   "u": "https://www.nps.gov/yell/learn/nature/volcano.htm"
+  },
+  {
+   "id": "ys-036",
+   "q": "How fast can a bison run?",
+   "a": "About 35 mph",
+   "w": [
+    "About 10 mph",
+    "About 20 mph",
+    "About 55 mph"
+   ],
+   "f": "Bison can also jump over objects about 5 feet high. Bulls weigh up to about 2,000 pounds.",
+   "s": "National Park Service: Bison",
+   "u": "https://www.nps.gov/yell/learn/nature/bison.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-111",
+   "d": "easy",
+   "q": "Most of Yellowstone National Park is in which state?",
+   "a": "Wyoming",
+   "w": [
+    "Montana",
+    "Idaho",
+    "Colorado"
+   ],
+   "f": "About 96% of the park is in Wyoming. The rest is in Montana (3%) and Idaho (1%).",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-137",
+   "d": "hard",
+   "q": "About how long is Yellowstone Lake's shoreline?",
+   "a": "141 miles",
+   "w": [
+    "14 miles",
+    "41 miles",
+    "1,400 miles"
+   ],
+   "f": "The lake is 20 miles long and 14 miles wide.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-182",
+   "d": "medium",
+   "q": "A bighorn ram's horns can weigh up to how much?",
+   "a": "40 pounds",
+   "w": [
+    "4 pounds",
+    "10 pounds",
+    "120 pounds"
+   ],
+   "f": "Horns can make up 8 to 12% of a ram's body weight.",
+   "s": "National Park Service: Bighorn Sheep",
+   "u": "https://www.nps.gov/yell/learn/nature/bighorn-sheep.htm"
+  },
+  {
+   "id": "ys-188",
+   "d": "easy",
+   "q": "Yellowstone has the nation's largest bison population on what kind of land?",
+   "a": "Public land",
+   "w": [
+    "Tribal land",
+    "Private ranch land",
+    "Military land"
+   ],
+   "f": "Bison are the largest land mammal in North America.",
+   "s": "National Park Service: Bison",
+   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
+  },
+  {
+   "id": "ys-072",
+   "q": "Which Yellowstone peak has a fire lookout staffed all summer that hikers can visit?",
+   "a": "Mount Washburn",
+   "w": [
+    "Eagle Peak",
+    "Electric Peak",
+    "Mount Sheridan"
+   ],
+   "f": "A lookout lives at the 10,219-foot summit from mid-June until fire season ends, watching for smoke.",
+   "s": "National Park Service: Mount Washburn",
+   "u": "https://www.nps.gov/places/000/mount-washburn.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-071",
+   "q": "Excelsior Geyser Crater pours more than how much hot water per minute into the Firehole River?",
+   "a": "4,000 gallons",
+   "w": [
+    "40 gallons",
+    "400 gallons",
+    "40,000 gallons"
+   ],
+   "f": "Excelsior once erupted more than 300 feet high in the late 1800s. Today it acts as a giant hot spring.",
+   "s": "National Park Service: Excelsior Geyser Crater",
+   "u": "https://www.nps.gov/places/000/excelsior-geyser-crater.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-152",
+   "d": "medium",
+   "q": "How close can you legally get to bison and elk in Yellowstone?",
+   "a": "No closer than 25 yards",
+   "w": [
+    "No closer than 5 yards",
+    "No closer than 10 feet",
+    "No closer than 1 mile"
+   ],
+   "f": "For bears, wolves and cougars the rule is 100 yards.",
+   "s": "National Park Service: Safety",
+   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+  },
+  {
+   "id": "ys-205",
+   "d": "easy",
+   "q": "After wolves returned to Yellowstone, what happened to the park's coyotes?",
+   "a": "Their numbers dropped by as much as half",
+   "w": [
+    "They doubled",
+    "They left the park entirely",
+    "They started hunting wolves"
+   ],
+   "f": "Coyotes are about one-third the size of a wolf.",
+   "s": "National Park Service: Coyote",
+   "u": "https://www.nps.gov/yell/learn/nature/coyote.htm"
+  },
+  {
+   "id": "ys-201",
+   "d": "medium",
+   "q": "Elk on Yellowstone's northern range regularly live to about what age?",
+   "a": "18 years",
+   "w": [
+    "5 years",
+    "40 years",
+    "75 years"
+   ],
+   "f": "That's well past the typical elk lifespan of about 13 years.",
+   "s": "National Park Service: Elk",
+   "u": "https://www.nps.gov/yell/learn/nature/elk.htm"
+  },
+  {
+   "id": "ys-099",
+   "d": "hard",
+   "q": "Who led the cavalry that took charge of Yellowstone in 1886?",
+   "a": "Captain Moses Harris",
+   "w": [
+    "General George Custer",
+    "Lt. Gustavus Doane",
+    "Captain Hiram Chittenden"
+   ],
+   "f": "He arrived with 50 men, fought fires and set the first strict rules to protect the park.",
+   "s": "National Park Service: Captain Moses Harris",
+   "u": "https://www.nps.gov/yell/blogs/the-superintendents-captain-moses-harris.htm"
+  },
+  {
+   "id": "ys-151",
+   "d": "easy",
+   "q": "Which town sits right at Yellowstone's West Entrance?",
+   "a": "West Yellowstone, Montana",
+   "w": [
+    "Gardiner, Montana",
+    "Cody, Wyoming",
+    "Jackson, Wyoming"
+   ],
+   "f": "The West Entrance road leads into the park toward Madison Junction.",
+   "s": "National Park Service: Madison",
+   "u": "https://www.nps.gov/yell/planyourvisit/madisonplan.htm"
+  },
+  {
+   "id": "ys-204",
+   "d": "medium",
+   "q": "How tall is Virginia Cascades, near Norris?",
+   "a": "60 feet",
+   "w": [
+    "6 feet",
+    "300 feet",
+    "600 feet"
+   ],
+   "f": "Nearby Gibbon Falls drops 84 feet over the old rim of the Yellowstone Caldera.",
+   "s": "National Park Service: Norris Geyser Basin",
+   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm"
+  },
+  {
+   "id": "ys-008",
+   "q": "Yellowstone Lake is North America's largest freshwater lake above what elevation?",
+   "a": "7,000 feet",
+   "w": [
+    "5,000 feet",
+    "9,000 feet",
+    "10,000 feet"
+   ],
+   "f": "The lake sits at 7,733 feet. It has 141 miles of shoreline and is up to 430 feet deep.",
+   "s": "National Park Service: Yellowstone Lake",
+   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-197",
+   "d": "medium",
+   "q": "How many hotels and lodges are inside Yellowstone?",
+   "a": "Nine",
+   "w": [
+    "Two",
+    "Twenty",
+    "Fifty"
+   ],
+   "f": "Together they have more than 2,000 rooms and cabins.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+  },
+  {
+   "id": "ys-139",
+   "d": "easy",
+   "q": "How can you watch Old Faithful erupt from home?",
+   "a": "On the National Park Service's live webcam",
+   "w": [
+    "Only on TV news",
+    "You can't. It's never filmed",
+    "Through a satellite app"
+   ],
+   "f": "Volunteers run the camera from about sunrise to sunset.",
+   "s": "National Park Service: Yellowstone Webcams",
+   "u": "https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm"
   },
   {
    "id": "ys-059",
@@ -1878,16 +2298,506 @@
    "d": "medium"
   },
   {
-   "id": "ys-137",
-   "d": "hard",
-   "q": "About how long is Yellowstone Lake's shoreline?",
-   "a": "141 miles",
+   "id": "ys-070",
+   "q": "What is the largest wild waterfowl in North America, found in Yellowstone?",
+   "a": "Trumpeter swan",
    "w": [
-    "14 miles",
-    "41 miles",
-    "1,400 miles"
+    "Canada goose",
+    "Common loon",
+    "American white pelican"
    ],
-   "f": "The lake is 20 miles long and 14 miles wide.",
+   "f": "Their wingspan can reach 8 feet. Around 1930, a small group in the Greater Yellowstone area helped the species survive.",
+   "s": "National Park Service: Trumpeter Swan",
+   "u": "https://www.nps.gov/yell/learn/nature/trumpeter-swan.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-073",
+   "q": "When grizzlies were listed as threatened in 1975, about how many lived in the Greater Yellowstone area?",
+   "a": "About 136",
+   "w": [
+    "About 12",
+    "About 1,000",
+    "About 5,000"
+   ],
+   "f": "By 2024 the population was estimated at about 1,030 bears.",
+   "s": "National Park Service: Forty Years of Grizzly Recovery",
+   "u": "https://www.nps.gov/yell/learn/forty-years-of-grizzly-bear-recovery.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-033",
+   "q": "Which president signed the law creating Yellowstone National Park?",
+   "a": "Ulysses S. Grant",
+   "w": [
+    "Theodore Roosevelt",
+    "Abraham Lincoln",
+    "Rutherford B. Hayes"
+   ],
+   "f": "Grant signed the act on March 1, 1872, only six months after the Hayden Expedition explored the area.",
+   "s": "National Park Service: Birth of a National Park",
+   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-074",
+   "q": "Yellowstone's Gibbon Falls tumbles over the remains of what?",
+   "a": "The rim of the Yellowstone Caldera",
+   "w": [
+    "An old Army dam",
+    "A glacier's edge",
+    "A lava tube"
+   ],
+   "f": "The falls drop 84 feet. The rock wall across the road is part of the caldera's inner rim.",
+   "s": "National Park Service: Gibbon Falls",
+   "u": "https://www.nps.gov/places/000/gibbon-falls.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-113",
+   "d": "easy",
+   "q": "Which Yellowstone grizzlies usually leave their winter dens first?",
+   "a": "Adult males",
+   "w": [
+    "Mothers with cubs",
+    "Yearlings",
+    "They all wake up the same day"
+   ],
+   "f": "Males often come out in early March, and mothers with cubs follow in April and May.",
+   "s": "National Park Service: First Grizzly Sighting of 2026",
+   "u": "https://www.nps.gov/yell/learn/news/26003.htm"
+  },
+  {
+   "id": "ys-112",
+   "d": "hard",
+   "q": "Before Steamboat Geyser woke up in March 2018, how long had it been quiet?",
+   "a": "More than 3½ years",
+   "w": [
+    "About 3 days",
+    "About 3 weeks",
+    "More than 300 years"
+   ],
+   "f": "Its new active phase set records for eruptions per year.",
+   "s": "U.S. Geological Survey: Steamboat Geyser's 2018 Reawakening",
+   "u": "https://www.usgs.gov/publications/2018-reawakening-and-eruption-dynamics-steamboat-geyser-worlds-tallest-active-geyser"
+  },
+  {
+   "id": "ys-046",
+   "q": "About how many hydrothermal features does Yellowstone have?",
+   "a": "More than 10,000",
+   "w": [
+    "About 500",
+    "About 2,000",
+    "More than 100,000"
+   ],
+   "f": "That count includes more than 500 active geysers, which is over half of all the geysers in the world.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-191",
+   "d": "easy",
+   "q": "Unlike most horned animals, what do pronghorn shed and regrow every year?",
+   "a": "The outer sheaths of their horns",
+   "w": [
+    "Their hooves",
+    "Their tails",
+    "Their teeth"
+   ],
+   "f": "The sheaths grow back each year, complete with their prongs.",
+   "s": "National Park Service: Pronghorn",
+   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
+  },
+  {
+   "id": "ys-040",
+   "q": "What gives the Grand Canyon of the Yellowstone its yellow walls?",
+   "a": "Iron in rock altered by hot water",
+   "w": [
+    "Gold deposits",
+    "Pollen",
+    "Lichen"
+   ],
+   "f": "Hot water altered the rhyolite rock, and the iron in it oxidized. The NPS says most of the yellows come from iron and sulfur in the rock.",
+   "s": "National Park Service: Canyon Village and the Grand Canyon",
+   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-032",
+   "q": "Roughly when did the eruption that formed today's Yellowstone Caldera happen?",
+   "a": "About 631,000 years ago",
+   "w": [
+    "About 63,000 years ago",
+    "About 6.3 million years ago",
+    "About 12,000 years ago"
+   ],
+   "f": "The Lava Creek eruption threw out more than 1,000 cubic kilometers of material and left a caldera about 30 by 45 miles.",
+   "s": "National Park Service: Volcano",
+   "u": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-134",
+   "d": "easy",
+   "q": "Can you bring your dog on Yellowstone's geyser basin boardwalks?",
+   "a": "No, not even on a leash or carried",
+   "w": [
+    "Yes, on a leash",
+    "Yes, if it's small",
+    "Only before 9 a.m."
+   ],
+   "f": "Pets aren't allowed in thermal areas at all.",
+   "s": "National Park Service: Yellowstone Safety",
+   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+  },
+  {
+   "id": "ys-127",
+   "d": "medium",
+   "q": "When Yellowstone became a park in 1872, Wyoming and Montana were what?",
+   "a": "Territories, not yet states",
+   "w": [
+    "Part of Canada",
+    "Already states",
+    "Part of Mexico"
+   ],
+   "f": "Both became states in 1889 and 1890, after the park was created.",
+   "s": "National Park Service: Birth of a National Park",
+   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm"
+  },
+  {
+   "id": "ys-170",
+   "d": "hard",
+   "q": "About how deep is Grand Prismatic Spring?",
+   "a": "More than 121 feet",
+   "w": [
+    "About 5 feet",
+    "About 30 feet",
+    "More than 1,000 feet"
+   ],
+   "f": "It's Yellowstone's largest hot spring.",
+   "s": "National Park Service: Explore Old Faithful",
+   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+  },
+  {
+   "id": "ys-206",
+   "d": "medium",
+   "q": "A wolverine from the Yellowstone area made news by becoming the first confirmed wolverine in which state in 90 years?",
+   "a": "Colorado",
+   "w": [
+    "Utah",
+    "Texas",
+    "Nebraska"
+   ],
+   "f": "A wolverine can weigh 13 to 31 pounds.",
+   "s": "National Park Service: Wolverine",
+   "u": "https://www.nps.gov/yell/learn/nature/wolverine.htm"
+  },
+  {
+   "id": "ys-153",
+   "d": "easy",
+   "q": "Which feature helps you tell a grizzly bear from a black bear?",
+   "a": "A shoulder hump",
+   "w": [
+    "Tall, pointed ears",
+    "A long tail",
+    "Spots on its back"
+   ],
+   "f": "Grizzlies have a distinct shoulder hump, a dish-shaped face and long claws.",
+   "s": "National Park Service: Brown Bears",
+   "u": "https://www.nps.gov/subjects/bears/brown-bears.htm"
+  },
+  {
+   "id": "ys-050",
+   "q": "In 1877, which people crossed Yellowstone in 13 days while fleeing the U.S. Army?",
+   "a": "The Nez Perce",
+   "w": [
+    "The Lakota",
+    "The Crow",
+    "The Blackfeet"
+   ],
+   "f": "About 800 men, women and children, with almost 2,000 horses, entered the park on August 23, 1877.",
+   "s": "National Park Service: Flight of the Nez Perce",
+   "u": "https://www.nps.gov/yell/learn/historyculture/flightnezperce.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-193",
+   "d": "hard",
+   "q": "In what year did the first study of Yellowstone's ospreys take place?",
+   "a": "1917",
+   "w": [
+    "1872",
+    "1950",
+    "1995"
+   ],
+   "f": "It was done by M. P. Skinner, the park's first naturalist.",
+   "s": "National Park Service: Osprey",
+   "u": "https://www.nps.gov/yell/learn/nature/osprey.htm"
+  },
+  {
+   "id": "ys-142",
+   "d": "easy",
+   "q": "Is it legal to swim in water that comes entirely from Yellowstone's hot springs?",
+   "a": "No, it's illegal",
+   "w": [
+    "Yes, anywhere",
+    "Yes, with a permit",
+    "Only in winter"
+   ],
+   "f": "Hot springs can scald, and people have died after entering them.",
+   "s": "National Park Service: Yellowstone Safety",
+   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+  },
+  {
+   "id": "ys-120",
+   "d": "medium",
+   "q": "Most of the water at Yellowstone's Norris Geyser Basin is what?",
+   "a": "Acidic",
+   "w": [
+    "Salty",
+    "Frozen",
+    "Drinkable"
+   ],
+   "f": "Norris is home to rare acid geysers and is the park's hottest thermal area.",
+   "s": "National Park Service: Norris Geyser Basin",
+   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm"
+  },
+  {
+   "id": "ys-180",
+   "d": "medium",
+   "q": "Norris Geyser Basin is named for Philetus W. Norris. Who was he?",
+   "a": "Yellowstone's second superintendent",
+   "w": [
+    "A gold miner",
+    "The first park ranger",
+    "A railroad president"
+   ],
+   "f": "Norris is Yellowstone's hottest, oldest and most dynamic thermal area.",
+   "s": "National Park Service: Norris Geyser Basin",
+   "u": "https://www.nps.gov/yell/planyourvisit/norrisplan.htm"
+  },
+  {
+   "id": "ys-067",
+   "q": "Which Yellowstone hot spring belches steam out of a cave like a dragon breathing smoke?",
+   "a": "Dragon's Mouth Spring",
+   "w": [
+    "Black Growler",
+    "Beryl Spring",
+    "Crested Pool"
+   ],
+   "f": "It's next to Mud Volcano, just north of Yellowstone Lake. Earlier names included 'The Belcher.'",
+   "s": "National Park Service: Dragon's Mouth Spring",
+   "u": "https://www.nps.gov/places/000/dragons-mouth-spring.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-147",
+   "d": "hard",
+   "q": "From 2014 to 2017, about how many cougars lived on Yellowstone's northern range?",
+   "a": "29 to 45",
+   "w": [
+    "3 to 5",
+    "100 to 150",
+    "More than 500"
+   ],
+   "f": "Cougars are secretive, so few visitors ever see one.",
+   "s": "National Park Service: Cougar",
+   "u": "https://www.nps.gov/yell/learn/nature/cougar.htm"
+  },
+  {
+   "id": "ys-106",
+   "d": "medium",
+   "q": "Yellowstone's Black Sand Basin is named for sand made from what?",
+   "a": "Obsidian (volcanic glass)",
+   "w": [
+    "Coal dust",
+    "Crushed lava rock from Hawaii",
+    "Iron filings"
+   ],
+   "f": "The basin, about a mile from Old Faithful, has some of the park's most colorful hot springs.",
+   "s": "National Park Service: Black Sand Basin",
+   "u": "https://www.nps.gov/places/000/black-sand-basin-trailhead.htm"
+  },
+  {
+   "id": "ys-121",
+   "d": "easy",
+   "q": "How did Old Faithful get its name?",
+   "a": "It erupts on a regular schedule",
+   "w": [
+    "It never stops steaming",
+    "It's the oldest geyser on Earth",
+    "A ranger named Faith found it"
+   ],
+   "f": "An 1870 expedition named it after watching how dependably it erupted.",
+   "s": "National Park Service: Old Faithful Geyser",
+   "u": "https://www.nps.gov/places/old-faithful-geyser.htm"
+  },
+  {
+   "id": "ys-047",
+   "q": "Who was Yellowstone's first superintendent?",
+   "a": "Nathaniel P. Langford",
+   "w": [
+    "John Muir",
+    "Ferdinand Hayden",
+    "Stephen Mather"
+   ],
+   "f": "Langford took the job even though it came with no pay.",
+   "s": "National Park Service: Birth of a National Park",
+   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-025",
+   "q": "The NPS says the travertine terraces at Mammoth Hot Springs look like what?",
+   "a": "A cave turned inside out",
+   "w": [
+    "A frozen waterfall",
+    "A wedding cake",
+    "A coral reef"
+   ],
+   "f": "Hot water rising through limestone builds the terraces, and they can change shape surprisingly fast.",
+   "s": "National Park Service: Hydrothermal Features",
+   "u": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "d": "medium"
+  },
+  {
+   "id": "ys-175",
+   "d": "medium",
+   "q": "A trumpeter swan's wingspan can reach about how wide?",
+   "a": "8 feet",
+   "w": [
+    "2 feet",
+    "4 feet",
+    "14 feet"
+   ],
+   "f": "It's North America's largest wild waterfowl.",
+   "s": "National Park Service: Trumpeter Swan",
+   "u": "https://www.nps.gov/yell/learn/nature/trumpeter-swan.htm"
+  },
+  {
+   "id": "ys-150",
+   "d": "easy",
+   "q": "Yellowstone's pikas don't hibernate. How do they get through the winter?",
+   "a": "They eat 'haystacks' of plants they gathered in summer",
+   "w": [
+    "They migrate south to Utah",
+    "They sleep in hot spring caves",
+    "They eat insects under the snow"
+   ],
+   "f": "Pikas live in rocky talus slopes and spend the summer gathering plants into piles.",
+   "s": "National Park Service: Pika",
+   "u": "https://www.nps.gov/yell/learn/nature/pika.htm"
+  },
+  {
+   "id": "ys-007",
+   "q": "About how many mammal species live in Yellowstone?",
+   "a": "67",
+   "w": [
+    "12",
+    "25",
+    "150"
+   ],
+   "f": "They include two kinds of bears and seven native hoofed mammals.",
+   "s": "National Park Service: Park Facts",
+   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-163",
+   "d": "medium",
+   "q": "Steamboat Geyser, the world's tallest active geyser, is in which geyser basin?",
+   "a": "Norris Geyser Basin",
+   "w": [
+    "Upper Geyser Basin",
+    "Midway Geyser Basin",
+    "Lower Geyser Basin"
+   ],
+   "f": "Its major eruptions shoot water more than 300 feet high.",
+   "s": "National Park Service: Steamboat Geyser",
+   "u": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm"
+  },
+  {
+   "id": "ys-083",
+   "q": "The green and orange mats around Yellowstone's hot springs are mostly made of what?",
+   "a": "Heat-loving bacteria",
+   "w": [
+    "Moss",
+    "Rust from old pipes",
+    "Algae from the lake"
+   ],
+   "f": "Some of these cyanobacteria grow in water as hot as about 167°F. Their colors change as the water cools.",
+   "s": "National Park Service: Thermophilic Bacteria",
+   "u": "https://www.nps.gov/yell/learn/nature/thermophilic-bacteria.htm",
+   "d": "easy"
+  },
+  {
+   "id": "ys-165",
+   "d": "medium",
+   "q": "How tall is the Upper Falls of the Yellowstone River?",
+   "a": "109 feet",
+   "w": [
+    "30 feet",
+    "250 feet",
+    "500 feet"
+   ],
+   "f": "It's upstream of the much taller Lower Falls.",
+   "s": "National Park Service: Canyon Village",
+   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
+  },
+  {
+   "id": "ys-065",
+   "q": "In 1948, which Yellowstone mudpot exploded into the forest, blowing trees out by their roots?",
+   "a": "Black Dragon's Caldron",
+   "w": [
+    "Mud Volcano",
+    "Fountain Paint Pot",
+    "Artists' Paintpots"
+   ],
+   "f": "It covered the surrounding forest in mud and is still churning beside the Mud Volcano trail.",
+   "s": "National Park Service: Mud Volcano Trail",
+   "u": "https://www.nps.gov/thingstodo/yell-mud-volcano-trails.htm",
+   "d": "hard"
+  },
+  {
+   "id": "ys-176",
+   "d": "easy",
+   "q": "How soon after birth can a pronghorn fawn walk?",
+   "a": "Within 30 minutes",
+   "w": [
+    "After 3 days",
+    "After 2 weeks",
+    "After a month"
+   ],
+   "f": "Before settlement, there may have been 35 million pronghorn in North America.",
+   "s": "National Park Service: Pronghorn",
+   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
+  },
+  {
+   "id": "ys-195",
+   "d": "medium",
+   "q": "Which mountain near Mammoth gets the most year-round use by Yellowstone's bighorn sheep?",
+   "a": "Mount Everts",
+   "w": [
+    "Mount Washburn",
+    "Eagle Peak",
+    "Electric Peak"
+   ],
+   "f": "A ram's horns can weigh up to 40 pounds.",
+   "s": "National Park Service: Bighorn Sheep",
+   "u": "https://www.nps.gov/yell/learn/nature/bighorn-sheep.htm"
+  },
+  {
+   "id": "ys-141",
+   "d": "hard",
+   "q": "What is Yellowstone's record high temperature?",
+   "a": "99°F",
+   "w": [
+    "85°F",
+    "110°F",
+    "120°F"
+   ],
+   "f": "It was recorded at Mammoth Hot Springs in 2002.",
    "s": "National Park Service: Park Facts",
    "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
@@ -1906,508 +2816,32 @@
    "d": "medium"
   },
   {
-   "id": "ys-108",
-   "d": "easy",
-   "q": "Which clever Yellowstone bird has learned to unzip backpacks to steal food?",
-   "a": "Raven",
+   "id": "ys-018",
+   "q": "Which animal is the most numerous large mammal in Yellowstone?",
+   "a": "Elk",
    "w": [
-    "Bald eagle",
-    "Magpie",
-    "Pelican"
-   ],
-   "f": "Ravens have figured out many zippers and buckles, so never leave a pack with food unattended.",
-   "s": "National Park Service: Raven",
-   "u": "https://www.nps.gov/yell/learn/nature/raven.htm"
-  },
-  {
-   "id": "ys-086",
-   "q": "Yellowstone's Petrified Tree, near Tower Junction, is an ancient what?",
-   "a": "Redwood",
-   "w": [
-    "Oak",
-    "Pine",
-    "Palm"
-   ],
-   "f": "Redwoods once grew here in a much warmer climate before volcanic mudflows buried them.",
-   "s": "National Park Service: Tower–Roosevelt",
-   "u": "https://www.nps.gov/yell/planyourvisit/towerrplan.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-122",
-   "d": "hard",
-   "q": "The 1959 Hebgen Lake earthquake near Yellowstone killed how many people?",
-   "a": "28",
-   "w": [
-    "2",
-    "150",
-    "None"
-   ],
-   "f": "A huge landslide in Madison Canyon was part of the disaster.",
-   "s": "U.S. Geological Survey: Hebgen Lake Earthquake",
-   "u": "https://www.usgs.gov/news/60-years-1959-m73-hebgen-lake-earthquake-its-history-and-effects-yellowstone-region"
-  },
-  {
-   "id": "ys-159",
-   "d": "easy",
-   "q": "What is the centerpiece of the Old Faithful Inn's lobby?",
-   "a": "A massive stone fireplace",
-   "w": [
-    "A giant totem pole",
-    "An indoor geyser",
-    "A bison statue"
-   ],
-   "f": "The fireplace is made of rhyolite, a volcanic rock.",
-   "s": "National Park Service: Explore Old Faithful",
-   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
-  },
-  {
-   "id": "ys-055",
-   "q": "Which Yellowstone entrance is open to regular cars all year?",
-   "a": "North Entrance",
-   "w": [
-    "West Entrance",
-    "East Entrance",
-    "South Entrance"
-   ],
-   "f": "The only road usually open to regular vehicles all year runs from the North Entrance at Gardiner, Montana, through Tower Junction to Cooke City.",
-   "s": "National Park Service: Park Roads",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkroads.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-071",
-   "q": "Excelsior Geyser Crater pours more than how much hot water per minute into the Firehole River?",
-   "a": "4,000 gallons",
-   "w": [
-    "40 gallons",
-    "400 gallons",
-    "40,000 gallons"
-   ],
-   "f": "Excelsior once erupted more than 300 feet high in the late 1800s. Today it acts as a giant hot spring.",
-   "s": "National Park Service: Excelsior Geyser Crater",
-   "u": "https://www.nps.gov/places/000/excelsior-geyser-crater.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-119",
-   "d": "easy",
-   "q": "Which Yellowstone valley is the world's top spot for watching wild wolves?",
-   "a": "Lamar Valley",
-   "w": [
-    "Hayden Valley",
-    "Paradise Valley",
-    "Death Valley"
-   ],
-   "f": "Wolves have been watched there since they returned in 1995. Early morning and evening are best.",
-   "s": "National Park Service: A Peak Experience Watching Wolves",
-   "u": "https://www.nps.gov/yell/learn/ys-24-1-a-peak-experience-watching-wolves-in-yellowstone-national-park.htm"
-  },
-  {
-   "id": "ys-156",
-   "d": "medium",
-   "q": "Yellowstone's designated swimming area is on which river?",
-   "a": "The Firehole River",
-   "w": [
-    "The Yellowstone River",
-    "The Lamar River",
-    "The Gibbon River"
-   ],
-   "f": "The Firehole Swim Area is off Firehole Canyon Drive, about 2 miles south of Madison Junction. Check that it's open before you go.",
-   "s": "National Park Service: Swimming",
-   "u": "https://www.nps.gov/yell/planyourvisit/swimming.htm"
-  },
-  {
-   "id": "ys-169",
-   "d": "medium",
-   "q": "About how many waterfalls does Yellowstone have?",
-   "a": "About 290",
-   "w": [
-    "About 12",
-    "About 60",
-    "About 2,000"
-   ],
-   "f": "It also has more than 500 active geysers, more than half the world's total.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
-  },
-  {
-   "id": "ys-126",
-   "d": "easy",
-   "q": "In Yellowstone, which animals is it okay to feed?",
-   "a": "None, not even birds or squirrels",
-   "w": [
-    "Only squirrels",
-    "Only birds",
-    "Only bison"
-   ],
-   "f": "Animals that get used to human food can become aggressive and may have to be put down.",
-   "s": "National Park Service: Yellowstone Safety",
-   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
-  },
-  {
-   "id": "ys-065",
-   "q": "In 1948, which Yellowstone mudpot exploded into the forest, blowing trees out by their roots?",
-   "a": "Black Dragon's Caldron",
-   "w": [
-    "Mud Volcano",
-    "Fountain Paint Pot",
-    "Artists' Paintpots"
-   ],
-   "f": "It covered the surrounding forest in mud and is still churning beside the Mud Volcano trail.",
-   "s": "National Park Service: Mud Volcano Trail",
-   "u": "https://www.nps.gov/thingstodo/yell-mud-volcano-trails.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-106",
-   "d": "medium",
-   "q": "Yellowstone's Black Sand Basin is named for sand made from what?",
-   "a": "Obsidian (volcanic glass)",
-   "w": [
-    "Coal dust",
-    "Crushed lava rock from Hawaii",
-    "Iron filings"
-   ],
-   "f": "The basin, about a mile from Old Faithful, has some of the park's most colorful hot springs.",
-   "s": "National Park Service: Black Sand Basin",
-   "u": "https://www.nps.gov/places/000/black-sand-basin-trailhead.htm"
-  },
-  {
-   "id": "ys-011",
-   "q": "Which animal became the official U.S. national mammal in 2016?",
-   "a": "American bison",
-   "w": [
-    "Grizzly bear",
-    "Bald eagle",
-    "Gray wolf"
-   ],
-   "f": "President Obama signed the National Bison Legacy Act on May 9, 2016.",
-   "s": "National Park Service: America's New National Mammal",
-   "u": "https://www.nps.gov/articles/bison-bellows-5-12-16.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-049",
-   "q": "Whose photographs, along with Thomas Moran's paintings, helped convince Congress to protect Yellowstone?",
-   "a": "William Henry Jackson",
-   "w": [
-    "Ansel Adams",
-    "Mathew Brady",
-    "Edward Curtis"
-   ],
-   "f": "Jackson's photographs and Moran's paintings showed lawmakers back East what the West really looked like.",
-   "s": "National Park Service: Birth of a National Park",
-   "u": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-046",
-   "q": "About how many hydrothermal features does Yellowstone have?",
-   "a": "More than 10,000",
-   "w": [
-    "About 500",
-    "About 2,000",
-    "More than 100,000"
-   ],
-   "f": "That count includes more than 500 active geysers, which is over half of all the geysers in the world.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-176",
-   "d": "easy",
-   "q": "How soon after birth can a pronghorn fawn walk?",
-   "a": "Within 30 minutes",
-   "w": [
-    "After 3 days",
-    "After 2 weeks",
-    "After a month"
-   ],
-   "f": "Before settlement, there may have been 35 million pronghorn in North America.",
-   "s": "National Park Service: Pronghorn",
-   "u": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
-  },
-  {
-   "id": "ys-044",
-   "q": "Which gateway town sits at Yellowstone's North Entrance?",
-   "a": "Gardiner, Montana",
-   "w": [
-    "Bozeman, Montana",
-    "Cody, Wyoming",
-    "Jackson, Wyoming"
-   ],
-   "f": "The North Entrance is marked by the Roosevelt Arch, and Gardiner is also home to the park's Heritage and Research Center.",
-   "s": "National Park Service: Mammoth Hot Springs and the North",
-   "u": "https://www.nps.gov/yell/planyourvisit/explore-mammoth.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-032",
-   "q": "Roughly when did the eruption that formed today's Yellowstone Caldera happen?",
-   "a": "About 631,000 years ago",
-   "w": [
-    "About 63,000 years ago",
-    "About 6.3 million years ago",
-    "About 12,000 years ago"
-   ],
-   "f": "The Lava Creek eruption threw out more than 1,000 cubic kilometers of material and left a caldera about 30 by 45 miles.",
-   "s": "National Park Service: Volcano",
-   "u": "https://www.nps.gov/yell/learn/nature/volcano.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-091",
-   "q": "Nearly all of Yellowstone's beaver colonies are found near which plant?",
-   "a": "Willow",
-   "w": [
-    "Aspen",
-    "Lodgepole pine",
-    "Sagebrush"
-   ],
-   "f": "Willow grows back quickly after beavers cut it. The park estimated 121 beaver colonies in 2024.",
-   "s": "National Park Service: Beaver",
-   "u": "https://www.nps.gov/yell/learn/nature/beaver.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-162",
-   "d": "easy",
-   "q": "Which central Yellowstone valley is one of the best places to see big herds of bison?",
-   "a": "Hayden Valley",
-   "w": [
-    "Paradise Valley",
-    "Firehole Canyon",
-    "Gardner Canyon"
-   ],
-   "f": "Large herds gather there in spring, early summer and during the August rut.",
-   "s": "National Park Service: Canyon Village",
-   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
-  },
-  {
-   "id": "ys-104",
-   "d": "medium",
-   "q": "How thick can the ice on Yellowstone Lake get in winter?",
-   "a": "More than 2 feet",
-   "w": [
-    "About 1 inch",
-    "About 6 inches",
-    "It never freezes"
-   ],
-   "f": "The lake usually freezes in late December or early January and thaws in late May or early June.",
-   "s": "National Park Service: Yellowstone Lake",
-   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm"
-  },
-  {
-   "id": "ys-007",
-   "q": "About how many mammal species live in Yellowstone?",
-   "a": "67",
-   "w": [
-    "12",
-    "25",
-    "150"
-   ],
-   "f": "They include two kinds of bears and seven native hoofed mammals.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-089",
-   "q": "What makes many lodgepole pine cones open up and release their seeds?",
-   "a": "The heat of a fire",
-   "w": [
-    "Freezing winter nights",
-    "Spring rain",
-    "Squirrels chewing them"
-   ],
-   "f": "These cones are sealed shut with resin that melts at about 113°F, so a burned forest quickly reseeds itself.",
-   "s": "National Park Service: Ecological Consequences of Fire",
-   "u": "https://www.nps.gov/yell/learn/nature/ecological-consequences-of-fire.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-082",
-   "q": "Which animal lives in Yellowstone today but is NOT native to the Greater Yellowstone area?",
-   "a": "Mountain goat",
-   "w": [
-    "Bighorn sheep",
-    "Moose",
+    "Bison",
+    "Mule deer",
     "Pronghorn"
    ],
-   "f": "They descend from goats released in Montana mountain ranges in the 1940s and 1950s, and they reached the park in the 1990s.",
-   "s": "National Park Service: Mountain Goat",
-   "u": "https://www.nps.gov/yell/learn/nature/mountain-goat.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-102",
-   "d": "hard",
-   "q": "How much did Congress set aside for the 1871 Hayden survey of Yellowstone?",
-   "a": "$40,000",
-   "w": [
-    "$400",
-    "$4,000",
-    "$4 million"
-   ],
-   "f": "The survey's report, photos and paintings helped convince Congress to create the park in 1872.",
-   "s": "National Park Service: National Parks, The American Experience",
-   "u": "https://www.nps.gov/parkhistory/online_books/runte1/chap2.htm"
-  },
-  {
-   "id": "ys-090",
-   "q": "Mammoth's 37-foot Liberty Cap, a dormant hot spring cone, was named after what?",
-   "a": "Caps worn during the French Revolution",
-   "w": [
-    "The Statue of Liberty's crown",
-    "A ship's smokestack",
-    "A soldier's helmet"
-   ],
-   "f": "The Hayden Survey named it in 1871. Hot water pushed up through the same opening for a very long time, slowly building the cone.",
-   "s": "National Park Service: Liberty Cap",
-   "u": "https://www.nps.gov/places/000/liberty-cap.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-134",
-   "d": "easy",
-   "q": "Can you bring your dog on Yellowstone's geyser basin boardwalks?",
-   "a": "No, not even on a leash or carried",
-   "w": [
-    "Yes, on a leash",
-    "Yes, if it's small",
-    "Only before 9 a.m."
-   ],
-   "f": "Pets aren't allowed in thermal areas at all.",
-   "s": "National Park Service: Yellowstone Safety",
-   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
-  },
-  {
-   "id": "ys-031",
-   "q": "Which is the oldest hotel still operating in Yellowstone?",
-   "a": "Lake Yellowstone Hotel",
-   "w": [
-    "Old Faithful Inn",
-    "Roosevelt Lodge",
-    "Canyon Lodge"
-   ],
-   "f": "It opened in 1891. Robert Reamer later added its signature columns and false balconies.",
-   "s": "National Park Service: Lake Hotel and Cabins",
-   "u": "https://www.nps.gov/places/000/lake-hotel-and-cabins.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-133",
-   "d": "hard",
-   "q": "About how many kinds of birds have been recorded in Yellowstone?",
-   "a": "About 330",
-   "w": [
-    "About 30",
-    "About 1,000",
-    "About 3,000"
-   ],
-   "f": "About 150 of them nest in the park.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
-  },
-  {
-   "id": "ys-136",
-   "d": "easy",
-   "q": "What is the largest land mammal in North America, often seen in Yellowstone?",
-   "a": "Bison",
-   "w": [
-    "Moose",
-    "Grizzly bear",
-    "Elk"
-   ],
-   "f": "Bulls can weigh about 2,000 pounds, and cows about half that.",
-   "s": "National Park Service: Basic Facts About Bison",
-   "u": "https://www.nps.gov/subjects/bison/bison-facts.htm"
-  },
-  {
-   "id": "ys-014",
-   "q": "How tall is the Lower Falls of the Yellowstone River?",
-   "a": "308 feet",
-   "w": [
-    "109 feet",
-    "190 feet",
-    "525 feet"
-   ],
-   "f": "Yellowstone has about 290 waterfalls, and the Lower Falls is the tallest one near a road.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-157",
-   "d": "easy",
-   "q": "Old Faithful is in which of Yellowstone's geyser basins?",
-   "a": "Upper Geyser Basin",
-   "w": [
-    "Norris Geyser Basin",
-    "West Thumb Geyser Basin",
-    "Lower Geyser Basin"
-   ],
-   "f": "Rangers predict five major geysers in the Upper Geyser Basin, including Old Faithful.",
-   "s": "National Park Service: Explore Old Faithful",
-   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
-  },
-  {
-   "id": "ys-073",
-   "q": "When grizzlies were listed as threatened in 1975, about how many lived in the Greater Yellowstone area?",
-   "a": "About 136",
-   "w": [
-    "About 12",
-    "About 1,000",
-    "About 5,000"
-   ],
-   "f": "By 2024 the population was estimated at about 1,030 bears.",
-   "s": "National Park Service: Forty Years of Grizzly Recovery",
-   "u": "https://www.nps.gov/yell/learn/forty-years-of-grizzly-bear-recovery.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-140",
-   "d": "medium",
-   "q": "About how high can a bison jump?",
-   "a": "About 5 feet",
-   "w": [
-    "They can't jump",
-    "About 1 foot",
-    "About 12 feet"
-   ],
-   "f": "Bison can also run up to 35 mph, so give them plenty of room.",
-   "s": "National Park Service: Bison",
-   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
-  },
-  {
-   "id": "ys-094",
-   "d": "medium",
-   "q": "Why does Yellowstone's Emerald Pool look green?",
-   "a": "Yellow microbes mixed with blue water",
-   "w": [
-    "Green dye from minerals",
-    "Algae from the river",
-    "Reflection of the forest"
-   ],
-   "f": "Microbes create many of Yellowstone's colors. As pools cool, they can turn orange and murky.",
-   "s": "National Park Service: Emerald Pool",
-   "u": "https://www.nps.gov/places/000/emerald-pool.htm"
-  },
-  {
-   "id": "ys-067",
-   "q": "Which Yellowstone hot spring belches steam out of a cave like a dragon breathing smoke?",
-   "a": "Dragon's Mouth Spring",
-   "w": [
-    "Black Growler",
-    "Beryl Spring",
-    "Crested Pool"
-   ],
-   "f": "It's next to Mud Volcano, just north of Yellowstone Lake. Earlier names included 'The Belcher.'",
-   "s": "National Park Service: Dragon's Mouth Spring",
-   "u": "https://www.nps.gov/places/000/dragons-mouth-spring.htm",
+   "f": "In summer, 10,000 to 20,000 elk live in the park. Fewer than 2,000 stay through the winter.",
+   "s": "National Park Service: Elk",
+   "u": "https://www.nps.gov/yell/learn/nature/elk.htm",
    "d": "easy"
+  },
+  {
+   "id": "ys-078",
+   "q": "Why can't you soak in Yellowstone's Boiling River right now?",
+   "a": "It has been closed since the 2022 floods",
+   "w": [
+    "It got too hot",
+    "Bison took it over",
+    "It dried up in an earthquake"
+   ],
+   "f": "The 2022 flood was called a 500-year event and changed the Gardner River where the Boiling River meets it.",
+   "s": "National Park Service: Swimming in Yellowstone",
+   "u": "https://www.nps.gov/yell/planyourvisit/swimming.htm",
+   "d": "medium"
   },
   {
    "id": "ys-128",
@@ -2424,228 +2858,32 @@
    "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
   },
   {
-   "id": "ys-050",
-   "q": "In 1877, which people crossed Yellowstone in 13 days while fleeing the U.S. Army?",
-   "a": "The Nez Perce",
+   "id": "ys-088",
+   "q": "How did the cutthroat trout get its name?",
+   "a": "From a red slash under its jaw",
    "w": [
-    "The Lakota",
-    "The Crow",
-    "The Blackfeet"
+    "From its sharp teeth",
+    "From fighting other fish",
+    "From an old fishing knife"
    ],
-   "f": "About 800 men, women and children, with almost 2,000 horses, entered the park on August 23, 1877.",
-   "s": "National Park Service: Flight of the Nez Perce",
-   "u": "https://www.nps.gov/yell/learn/historyculture/flightnezperce.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-166",
-   "d": "easy",
-   "q": "A side hike off the Fairy Falls Trail leads to an overlook of which famous hot spring?",
-   "a": "Grand Prismatic Spring",
-   "w": [
-    "Morning Glory Pool",
-    "Dragon's Mouth Spring",
-    "Mammoth Hot Springs"
-   ],
-   "f": "Grand Prismatic is Yellowstone's largest hot spring.",
-   "s": "National Park Service: Madison",
-   "u": "https://www.nps.gov/yell/planyourvisit/madisonplan.htm"
-  },
-  {
-   "id": "ys-003",
-   "q": "About how many earthquakes does Yellowstone have each year?",
-   "a": "1,000 to 3,000",
-   "w": [
-    "About 10",
-    "About 100",
-    "More than 50,000"
-   ],
-   "f": "Yellowstone sits on an active volcano and has one of the world's largest calderas, about 45 by 30 miles.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-182",
-   "d": "medium",
-   "q": "A bighorn ram's horns can weigh up to how much?",
-   "a": "40 pounds",
-   "w": [
-    "4 pounds",
-    "10 pounds",
-    "120 pounds"
-   ],
-   "f": "Horns can make up 8 to 12% of a ram's body weight.",
-   "s": "National Park Service: Bighorn Sheep",
-   "u": "https://www.nps.gov/yell/learn/nature/bighorn-sheep.htm"
-  },
-  {
-   "id": "ys-077",
-   "q": "Yellowstone's Roosevelt Lodge, finished in 1920, is built from what?",
-   "a": "Unpeeled logs",
-   "w": [
-    "Stone blocks",
-    "Adobe bricks",
-    "Steel and glass"
-   ],
-   "f": "Theodore Roosevelt camped nearby in 1903, though not at the lodge site itself.",
-   "s": "National Park Service: Roosevelt Lodge",
-   "u": "https://www.nps.gov/places/000/roosevelt-lodge.htm",
+   "f": "Yellowstone's native cutthroat also have dark spots, mostly toward the tail.",
+   "s": "National Park Service: Yellowstone Trout Facts",
+   "u": "https://www.nps.gov/yell/learn/ys-25-1-yellowstone-trout-facts.htm",
    "d": "easy"
   },
   {
-   "id": "ys-158",
+   "id": "ys-149",
    "d": "medium",
-   "q": "Yellowstone Lake has North America's largest population of which wild fish?",
-   "a": "Cutthroat trout",
+   "q": "If a bison raises its tail, what is it telling you?",
+   "a": "You're too close",
    "w": [
-    "Rainbow trout",
-    "Brook trout",
-    "Arctic grayling"
+    "It wants food",
+    "It's about to lie down",
+    "It's calling its calf"
    ],
-   "f": "The lake covers about 132 square miles.",
-   "s": "National Park Service: Yellowstone Lake",
-   "u": "https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm"
-  },
-  {
-   "id": "ys-170",
-   "d": "hard",
-   "q": "About how deep is Grand Prismatic Spring?",
-   "a": "More than 121 feet",
-   "w": [
-    "About 5 feet",
-    "About 30 feet",
-    "More than 1,000 feet"
-   ],
-   "f": "It's Yellowstone's largest hot spring.",
-   "s": "National Park Service: Explore Old Faithful",
-   "u": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
-  },
-  {
-   "id": "ys-172",
-   "d": "medium",
-   "q": "What's tricky about seeing both of the Yellowstone River's big waterfalls?",
-   "a": "No single spot shows both at once",
-   "w": [
-    "They only flow in spring",
-    "One is underground",
-    "You need a boat to see them"
-   ],
-   "f": "The canyon bends between the Upper and Lower Falls.",
-   "s": "National Park Service: Canyon Village",
-   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
-  },
-  {
-   "id": "ys-148",
-   "d": "easy",
-   "q": "Which famous South Rim viewpoint looks across the Grand Canyon of the Yellowstone to the Lower Falls?",
-   "a": "Artist Point",
-   "w": [
-    "Lookout Point",
-    "Grand View",
-    "Inspiration Point"
-   ],
-   "f": "From Artist Point you look across the canyon to the 308-foot Lower Falls.",
-   "s": "National Park Service: Canyon Village",
-   "u": "https://www.nps.gov/yell/planyourvisit/canyonplan.htm"
-  },
-  {
-   "id": "ys-036",
-   "q": "How fast can a bison run?",
-   "a": "About 35 mph",
-   "w": [
-    "About 10 mph",
-    "About 20 mph",
-    "About 55 mph"
-   ],
-   "f": "Bison can also jump over objects about 5 feet high. Bulls weigh up to about 2,000 pounds.",
-   "s": "National Park Service: Bison",
-   "u": "https://www.nps.gov/yell/learn/nature/bison.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-076",
-   "q": "After waking up in 2018, Steamboat Geyser hit a record of how many eruptions in a single year?",
-   "a": "48",
-   "w": [
-    "3",
-    "12",
-    "300"
-   ],
-   "f": "It erupted 48 times in both 2019 and 2020, after barely erupting for years.",
-   "s": "National Park Service: Steamboat Geyser",
-   "u": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm",
-   "d": "hard"
-  },
-  {
-   "id": "ys-043",
-   "q": "Why has Morning Glory Pool lost much of its deep blue color?",
-   "a": "Visitors threw coins and trash in",
-   "w": [
-    "An earthquake drained it",
-    "Algae from tourists' boots",
-    "Acid rain"
-   ],
-   "f": "The junk clogged the vent and the water cooled, so orange and yellow bacteria spread toward the center of the pool.",
-   "s": "National Park Service: Morning Glory Pool",
-   "u": "https://www.nps.gov/places/000/morning-glory-pool.htm",
-   "d": "easy"
-  },
-  {
-   "id": "ys-010",
-   "q": "Isa Lake, on the Continental Divide at Craig Pass, was once probably the only lake on Earth to drain naturally into what?",
-   "a": "Two oceans",
-   "w": [
-    "An underground cave",
-    "A geyser",
-    "Two countries"
-   ],
-   "f": "The NPS says this may now happen only at peak snowmelt after winters with deep snow.",
-   "s": "National Park Service: Isa Lake",
-   "u": "https://www.nps.gov/places/000/isa-lake.htm",
-   "d": "medium"
-  },
-  {
-   "id": "ys-116",
-   "d": "hard",
-   "q": "About how many bison lived in Yellowstone before calving season in 2025?",
-   "a": "About 5,300",
-   "w": [
-    "About 500",
-    "About 25,000",
-    "About 100,000"
-   ],
-   "f": "In 1901, only about 25 were counted, so the herd's comeback is a conservation success story.",
-   "s": "National Park Service: Bison",
-   "u": "https://www.nps.gov/yell/learn/nature/bison.htm"
-  },
-  {
-   "id": "ys-139",
-   "d": "easy",
-   "q": "How can you watch Old Faithful erupt from home?",
-   "a": "On the National Park Service's live webcam",
-   "w": [
-    "Only on TV news",
-    "You can't. It's never filmed",
-    "Through a satellite app"
-   ],
-   "f": "Volunteers run the camera from about sunrise to sunset.",
-   "s": "National Park Service: Yellowstone Webcams",
-   "u": "https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm"
-  },
-  {
-   "id": "ys-131",
-   "d": "medium",
-   "q": "About how many miles of hiking trails does Yellowstone have?",
-   "a": "About 1,100",
-   "w": [
-    "About 50",
-    "About 300",
-    "About 10,000"
-   ],
-   "f": "There are also 92 trailheads and nearly 300 backcountry campsites.",
-   "s": "National Park Service: Park Facts",
-   "u": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm"
+   "f": "A raised tail is a warning sign. Back away to at least 25 yards.",
+   "s": "National Park Service: Safety",
+   "u": "https://www.nps.gov/yell/planyourvisit/safety.htm"
   }
  ]
 }
