@@ -20,5 +20,14 @@ for (const f of fs.readdirSync(qdir).filter(f => f.endsWith(".json"))) {
   });
   console.log(`${f}: ${bank.items.length} questions, ${bad} with problems`);
   fail += bad;
+  // Same-questions-for-everyone guard: today and the next 14 days must match the last pushed version exactly.
+  try {
+    const prev = JSON.parse(require("child_process").execSync(`git show origin/main:questions/${f}`, { cwd: path.join(__dirname, ".."), encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }));
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Denver", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(new Date()).map(x => [x.type, +x.value]));
+    const today = Math.floor((Date.UTC(p.year, p.month - 1, p.day) - Date.UTC(2026, 10, 17)) / 864e5) + 1;
+    for (let d = 1; d <= today + 14 && d <= prev.items.length; d++) {
+      if (!bank.items[d - 1] || bank.items[d - 1].id !== prev.items[d - 1].id) { console.log(`  ${f}: day ${d} changed (${prev.items[d - 1].id} -> ${bank.items[d - 1] && bank.items[d - 1].id}). Past days, today and the next 14 days must never change.`); fail++; break; }
+    }
+  } catch (e) { /* not pushed yet */ }
 }
 process.exit(fail ? 1 : 0);
