@@ -171,7 +171,9 @@ var cat = null; // nothing is open until the visitor picks a category
 
 // Questions play in file order, one per day. New questions are only ever appended, so past days never change.
 function load(c){
-  if (!cache[c]) cache[c] = fetch(SRC + c + ".json").then(function(r){ if (!r.ok) throw r.status; return r.json(); })
+  // "no-cache" makes the browser check for the latest file every visit (a tiny "not modified" reply when nothing
+  // changed), so no one plays from a stale copy and everyone gets the same question.
+  if (!cache[c]) cache[c] = fetch(SRC + c + ".json", {cache:"no-cache"}).then(function(r){ if (!r.ok) throw r.status; return r.json(); })
     .catch(function(e){ delete cache[c]; throw e; });
   return cache[c];
 }
@@ -251,6 +253,7 @@ function answer(choice, q){
   if (answerFor(cat, q)) return;
   store.set("ans:" + cat + ":" + key, {id:q.id, choice:choice, ok:choice === q.a});
   var s = stats(cat), ok = choice === q.a;
+  if (s.lastDay === day){ render(true); return; } // only the first answer each day counts toward stats
   s.played++; if (ok) s.correct++;
   s.streak = ok ? (s.lastDay === day - 1 && s.last ? s.streak + 1 : 1) : 0;
   s.best = Math.max(s.best, s.streak); s.last = ok; s.lastDay = day;
